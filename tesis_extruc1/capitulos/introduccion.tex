@@ -1,0 +1,103 @@
+% capitulos/introduccion.tex
+\chapter{Introducción}
+\label{chap:introduccion}
+%Planteamiento del Problema Estadístico-Metodológico
+
+En el análisis de poblaciones multivariadas para la detección de patrones de comportamiento y su evolución histórica, es necesario recurrir a técnicas estadísticas que permitan reducir la complejidad de los datos sin perder su estructura esencial. Los algoritmos de agrupamiento no supervisado (clustering) constituyen una herramienta fundamental para este fin, al permitir segmentar una población en subgrupos homogéneos basándose en la similitud multivariada de sus miembros. Sin embargo, la aplicación efectiva de estos métodos en estudios de carácter longitudinal y espacial -donde se busca no solo describir un momento, sino también comprender dinámicas de cambio- se enfrenta a un conjunto de desafíos metodológicos interconectados que limitan la robustez y comparabilidad de los hallazgos.\\
+
+El primer desafío radica en la selección del algoritmo de clustering. Existe una variedad de enfoques particionales, como el K-means, sus variantes híbridas con reducción de dimensionalidad (PCA-K-means), o aquellas que preservan la topología de los datos (SOM-K-means). El comportamiento de cada uno depende críticamente de la estructura de los datos, y no existe un criterio universal para determinar a priori cuál es el más adecuado para un problema dado. Esta elección, a menudo arbitraria o basada en conveniencia, puede sesgar sustancialmente los resultados.\\
+
+En segundo lugar, se requiere un esquema de validación robusto y multicriterio. La evaluación de la calidad de un agrupamiento no puede depender de una única métrica (como el índice de silueta), ya que estas capturan dimensiones diferentes de la calidad: cohesión interna, separación entre grupos, estabilidad, y error de reconstrucción. Un marco de evaluación integral debe ponderar estas dimensiones de forma conjunta para emitir un veredicto balanceado sobre la idoneidad de una segmentación.\\
+
+El tercer y más crítico desafío para los análisis longitudinales es el de la comparabilidad o homologación temporal de los clusters. Las etiquetas asignadas a los grupos (e.g., Cluster 1, Cluster 2) son inherentemente arbitrarias y se reinicializan en cada ejecución independiente del algoritmo. Por tanto, un elemento clasificado en el \textbf{Cluster A} en 2016 y en el \textbf{Cluster B} en 2023 no implica necesariamente un cambio de perfil; puede deberse simplemente a una permutación en el etiquetado. Esta incomparabilidad directa obstruye el análisis de la estabilidad, la transición y la evolución de los perfiles poblacionales a lo largo del tiempo.\\
+
+En conjunto, estos desafíos revelan una brecha metodológica: la carencia de un marco integrado que, para el análisis espaciotemporal de poblaciones multivariadas, combine (i) un protocolo sistemático de comparación y selección de algoritmos basado en consenso multicriterio, con (ii) una estrategia explícita para homologar etiquetas y rastrear perfiles conceptuales a través del tiempo. La presente investigación se centra en desarrollar, aplicar y validar dicho marco.
+
+\section{Contexto y Motivación Aplicada}
+El marco metodológico descrito anteriormente encuentra un terreno de aplicación idóneo y de urgente relevancia en el estudio de la fuerza laboral de Cuba. La dinámica demográfica del país, caracterizada por uno de los procesos de envejecimiento poblacional más acelerados de la región, impone presiones estructurales sobre la disponibilidad y composición de su mano de obra. Para la formulación de políticas laborales y sociales efectivas, resulta insuficiente el análisis agregado a nivel nacional o provincial, ya que enmascara la pronunciada heterogeneidad socioeconómica y ocupacional existente entre sus 168 municipios.\\
+
+La Encuesta Nacional de Ocupación (ENO), realizada por la Oficina Nacional de Estadística e Información (ONEI), constituye la fuente de datos continua más completa sobre el mercado laboral cubano. Provee microdatos a nivel individual que, una vez agregados, permiten construir para cada municipio un perfil multivariado que integra dimensiones ocupacionales (según el Clasificador Nacional Uniforme de Ocupaciones - CNUO), demográficas (edad media, proporción de jubilados), de condición de actividad (tasa de ocupación) y socioeconómicas (ingresos medios en moneda nacional y extranjera). La disponibilidad de estos datos para un corte longitudinal (2016, 2018, 2020, 2023, 2024) genera un escenario perfecto -y a la vez desafiante- para poner a prueba el marco metodológico propuesto: un conjunto de datos complejo (alta dimensionalidad), con estructura espacial (municipios) y una componente temporal explícita.\\
+
+Por lo tanto, la caracterización de la fuerza laboral cubana a nivel municipal no solo es un problema aplicado de gran importancia para el diagnóstico y la planificación nacional, sino que también se erige como el caso de estudio ejemplar para demostrar la utilidad y robustez de un marco estadístico diseñado para superar las limitaciones de selección, validación y comparabilidad temporal en el clustering de poblaciones multivariadas. 
+
+
+\section{Objetivos}
+Derivado del problema metodológico general y del contexto aplicado, esta tesis se guía por la siguiente pregunta de investigación principal y sus preguntas específicas:\\
+¿Cómo desarrollar un marco metodológico robusto para la caracterización espaciotemporal de poblaciones multivariadas que supere las limitaciones de selección, validación y comparabilidad temporal de los enfoques de clustering?
+\begin{enumerate}
+	
+	\item [P1 (Metodológica)] ¿Qué algoritmo de clustering particional (K-means, PCA+K-means, SOM+K-means), evaluado mediante un criterio de consenso multicriterio, provee la segmentación más robusta y estable para datos municipales multivariados y longitudinales?
+	
+	\item [P2 (Aplicada)] Aplicando el marco metodológico óptimo, ¿qué perfiles ocupacionales-demográficos diferenciados y estables pueden identificarse a nivel municipal en Cuba (2016-2024), y cuál es su dinámica espaciotemporal?
+\end{enumerate}
+\subsection{Objetivo general}
+\textbf{Desarrollar y aplicar un marco metodológico basado en la aplicación y validación comparativa de métodos de clustering no supervisado para caracterizar los perfiles ocupacionales y demográficos de la fuerza laboral en Cuba a nivel municipal, así como su evolución espacial y temporal durante el período 2016–2024.}
+
+\subsection{Objetivos específicos}
+\begin{enumerate}
+	\item Comparar metodológicamente distintos enfoques de clustering no supervisado (K-means, PCA-K-means y SOM-K-means) para la segmentación de los 168 municipios cubanos en los años 2016, 2018, 2020, 2023 y 2024, utilizando un criterio de validación multicriterio.
+	\item Identificar y caracterizar los perfiles ocupacionales y demográficos municipales resultantes, atendiendo a la composición ocupacional (CNUO), la estructura etaria y variables socioeconómicas relevantes.
+	\item Analizar la dimensión espacial y temporal de los perfiles identificados, evaluando la estabilidad y los cambios en la pertenencia de los municipios a los clusters a lo largo del período de estudio.
+	
+\end{enumerate}
+
+\section{Justificación, Innovación y Aportes}
+Esta investigación se justifica por su doble contribución, metodológica y aplicada, dirigida a llenar una brecha identificada tanto en la literatura estadística como en el análisis de políticas públicas en Cuba.\\
+
+\textbf{Innovación y Aportes Metodológicos:}\\
+La principal contribución de este trabajo es el desarrollo de un marco metodológico integrado y reproducible para el análisis espaciotemporal de poblaciones multivariadas mediante clustering. Su innovación radica en:
+\begin{enumerate}
+	\item Protocolo de Selección Multicriterio: Propone un sistema de consenso basado en un portafolio de métricas de validación interna (Silueta, APN, AD, ADM, FOM, SSE) para seleccionar de manera objetiva y robusta el algoritmo de clustering más adecuado a las características de los datos, superando la dependencia de una única métrica o de elecciones arbitrarias.
+	\item Estrategia de Homologación Temporal: Introduce un procedimiento explícito para superar la incomparabilidad de las etiquetas de clusters entre períodos, permitiendo el rastreo y análisis longitudinal de perfiles poblacionales conceptuales (e.g., envejecido, terciarizado). Esta estrategia, que combina el análisis de variables distintivas y el índice de Jaccard, es generalizable a otros estudios diacrónicos.
+	\item Implementación Reproducible: Todo el marco se implementa en el lenguaje R, garantizando transparencia y replicabilidad. El flujo de trabajo desde los microdatos hasta la caracterización final constituye una herramienta valiosa para la comunidad estadística.
+	
+\end{enumerate}
+
+Aportes Aplicados a la sociedad:
+Como caso de demostración, la tesis genera los siguientes aportes concretos para el contexto cubano:
+\begin{enumerate}
+	\item Diagnóstico Municipal Granular: Proporciona la primera caracterización de perfiles ocupacionales-demográficos a nivel de los 168 municipios cubanos, revelando patrones de heterogeneidad que los análisis agregados ocultan.
+	\item Evidencia Longitudinal: Cuantifica la estabilidad y el cambio en la estructura laboral municipal entre 2016 y 2024, identificando territorios con dinámicas críticas (como el envejecimiento laboral avanzado persistente) y otros con mayor volatilidad.
+	\item Insumo para trabajos sociales diferenciados: Los perfiles identificados y su localización espacial ofrecen una base cuantitativa sólida para el diseño de estrategias laborales, demográficas y de desarrollo territorial diferenciadas, alineadas con las realidades específicas de cada grupo de municipios
+\end{enumerate}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Alcances y limitaciones}
+Es importante precisar los límites conceptuales y metodológicos de esta investigación para contextualizar adecuadamente sus hallazgos y proyecciones.
+
+Alcance:
+\begin{enumerate}
+	\item Unidad de Análisis: El estudio se centra en el nivel municipal como unidad primaria de agregación y análisis. No se realizan inferencias a nivel individual o provincial, aunque los resultados pueden agruparse posteriormente.
+	
+	\item Período de Estudio: Cubre los años 2016, 2018, 2020, 2023 y 2024. Esta selección permite capturar tendencias previas y posteriores a eventos significativos (como la pandemia de COVID-19 y reformas económicas), aunque no constituye una serie temporal continua anual.
+	
+	\item Variables Consideradas: El perfil multivariado se construye a partir de las variables disponibles en la ENO, priorizando dimensiones estructurales ocupacionales, demográficas y socioeconómicas. Se excluyen variables de contexto municipal exógenas (como PIB local, infraestructura) por no estar contenidas en la fuente primaria.
+	
+	\item Naturaleza del Análisis: El trabajo es fundamentalmente exploratorio y descriptivo. El marco identifica asociaciones, patrones y perfiles, pero no establece relaciones causales ni prueba hipótesis predictivas.
+	
+\end{enumerate}
+
+Limitaciones:
+\begin{enumerate}
+	\item Naturaleza de los Datos: Los datos provienen de una encuesta por muestreo (ENO) y, por tanto, están sujetos a errores de muestreo, cobertura y medición. Las estimaciones a nivel municipal, especialmente para aquellos con menor tamaño muestral, pueden presentar mayor variabilidad.
+	
+	\item Dependencia de la Configuración: El rendimiento de los algoritmos de clustering y el resultado del protocolo de consenso pueden ser sensibles a configuraciones específicas (como el número de clusters $K=7$, la topología del SOM o el conjunto de métricas de validación elegido). Si bien estas decisiones se fundamentan en la literatura y análisis exploratorio, constituyen una elección del investigador.
+	
+	\item Componente Estocástico: Los algoritmos K-means y SOM tienen una dependencia de la inicialización aleatoria. Aunque este efecto se mitiga mediante múltiples réplicas (nstart) en el caso de K-means, persiste un componente de variabilidad no determinista.
+	
+	\item Homologación Conceptual: La estrategia de homologación temporal permite rastrear perfiles definidos por un conjunto de variables clave. La identificación y denominación de estos perfiles (e.g., envejecido/urbano) implica una interpretación subjetiva por parte del investigador, aunque apoyada en la evidencia cuantitativa.
+	
+\end{enumerate}
+
+\section{Estructura de la Tesis}
+
+El documento se organiza en seis capítulos principales, además de los elementos preliminares y los anexos, de la siguiente manera:
+\begin{enumerate}
+	\item Capítulo 2: Marco Teórico y Estado del Arte. Revisa la literatura sobre i) los estudios de la fuerza laboral y el envejecimiento en Cuba, y ii) los fundamentos metodológicos de los algoritmos de clustering, las métricas de validación y las técnicas para el análisis longitudinal de agrupamientos, identificando la brecha que esta tesis pretende abordar.
+	\item Capítulo 3: Metodología. Describe en detalle el marco metodológico propuesto. Detalla las fuentes de datos, el preprocesamiento, la implementación de los tres algoritmos de clustering evaluados, el sistema de validación multicriterio y la estrategia para la homologación temporal y el análisis espaciotemporal.
+	\item Capítulo 4: Resultados. Presenta los hallazgos de la aplicación del marco al caso de estudio. Incluye la selección del algoritmo óptimo, la caracterización de los perfiles municipales identificados, su representación espacial y el análisis de su evolución y estabilidad temporal.
+	\item Capítulo 5: Discusión. Interpreta los resultados a la luz del marco teórico, discutiendo las implicaciones metodológicas (robustez del marco) y sustantivas (patrones de la fuerza laboral cubana). Se contrastan los hallazgos con la literatura existente y se analizan las limitaciones del estudio.
+	\item Capítulo 6: Conclusiones. Sintetiza las contribuciones principales de la investigación, tanto metodológicas como aplicadas, y propone líneas futuras de trabajo derivadas de los hallazgos y limitaciones identificadas.
+\end{enumerate}
+
+Finalmente, la tesis incluye Anexos con material complementario detallado, como tablas de resultados extensas, el código R central para la reproducción del análisis y figuras auxiliares.

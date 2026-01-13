@@ -1,0 +1,80 @@
+\chapter{Anexos-A}
+\section{Códigos R}
+\label{cod:estandarizacion}
+\begin{lstlisting}[language=R, caption=Lineas para adecuación de los datos]
+	cuantificado <- read.csv("cuan2.csv")
+	quan2<- quan2 %>% as.matrix() %>% scale() %>% as.data.frame()
+	
+\end{lstlisting}
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{cod:algoritmoA1}
+\begin{lstlisting}[language=R, caption=Realización de k-means]
+	kmeans2 <- kmeans(x = quan2, centers = 7, iter.max = 5000,nstart = 500)
+	ordena_k_means <- function(objeto_k_means) {
+		tamanos <- objeto_k_means$size
+		orden_original <- order(tamanos, decreasing = TRUE)  
+		mapeo <- setNames(1:length(tamanos), orden_original)
+		clusters_ordenados <- mapeo[as.character(objeto_k_means$cluster)]
+		objeto_k_means$cluster <- clusters_ordenados
+		objeto_k_means$size <- table(clusters_ordenados)
+		objeto_k_means$centers <- objeto_k_means$centers[orden_original, ]
+		objeto_k_means$withinss <- objeto_k_means$withinss[orden_original ]
+		print("Tamanos de clusters reordenados:")
+		print(objeto_k_means$size)
+		return(objeto_k_means)
+	}
+	kmeans2 <- ordena_k_means(kmeans2)
+	
+	
+\end{lstlisting}
+%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{cod:algoritmoA2}
+\begin{lstlisting}[language=R, caption=Realización de PCA y k-means]
+	componente <- PCA(quan2,ncp = 5)
+	  datos <- componente$ind$coord[,1:5]
+	km_clusters <- kmeans(x = datos, centers = 7, nstart = 500)
+	ordena_k_means <- function(objeto_k_means) {
+		tamanos <- objeto_k_means$size
+		orden_original <- order(tamanos, decreasing = TRUE)  # Orden descendente
+		mapeo <- setNames(1:length(tamanos), orden_original)
+		clusters_ordenados <- mapeo[as.character(objeto_k_means$cluster)]
+		objeto_k_means$cluster <- clusters_ordenados
+		objeto_k_means$size <- table(clusters_ordenados)
+		objeto_k_means$centers <- objeto_k_means$centers[orden_original, ]
+		objeto_k_means$withinss <- objeto_k_means$withinss[orden_original ]
+		print("Tamanos de clusters reordenados:")
+		print(objeto_k_means$size)
+		return(objeto_k_means)
+	}
+	km_clusters <- ordena_k_means(km_clusters)
+
+\end{lstlisting}
+
+\label{cod:algoritmoA3}
+\begin{lstlisting}[language=R, caption=Realización de SOM y k-means]
+	quant.supersom <- supersom(quan2 %>% as.matrix() %>% scale(),keep.data = TRUE,
+								somgrid(7, 7, "hexagonal"),rlen = 500)
+	set.seed(100)
+	clust <- kmeans(quant.supersom$codes[[1]], centers = 7, nstart = 500)
+	ordena_k_means <- function(objeto_k_means) {
+		tamanos <- objeto_k_means$size
+		orden_original <- order(tamanos, decreasing = TRUE)  # Orden descendente
+		mapeo <- setNames(1:length(tamanos), orden_original)
+		clusters_ordenados <- mapeo[as.character(objeto_k_means$cluster)]
+		objeto_k_means$cluster <- clusters_ordenados
+		objeto_k_means$size <- table(clusters_ordenados)
+		objeto_k_means$centers <- objeto_k_means$centers[orden_original, ]
+		objeto_k_means$withinss <- objeto_k_means$withinss[orden_original ]
+		print("Tamanos de clusters reordenados:")
+		print(objeto_k_means$size)
+		return(objeto_k_means)
+	}
+	print(clust$size)
+	clust<- ordena_k_means(clust)
+\end{lstlisting}
+
+
+
+%fviz_nbclust(quan2, kmeans, method = "wss",k.max = 20) +
+%geom_vline(xintercept = 7, linetype = 2) +
+%labs(subtitle = "Método del Codo")

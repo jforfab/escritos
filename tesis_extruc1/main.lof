@@ -1,0 +1,28 @@
+\babel@toc {spanish}{}\relax 
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {1}{\ignorespaces Clasificación de municipios cubanos obtenida con el algoritmo K-means simple (Algoritmo 1) para el año 2023.}}{52}{figure.caption.8}%
+\contentsline {figure}{\numberline {2}{\ignorespaces Clasificación de municipios cubanos obtenida con el algoritmo PCA + K-means (Algoritmo 2) para el año 2023.}}{53}{figure.caption.9}%
+\contentsline {figure}{\numberline {3}{\ignorespaces Clasificación de municipios cubanos obtenida con el algoritmo SOM + K-means (Algoritmo 3) para el año 2023.}}{53}{figure.caption.10}%
+\contentsline {figure}{\numberline {4}{\ignorespaces Contribución de las variables a la primera componente principal (Dim-1) del PCA.}}{54}{figure.caption.11}%
+\contentsline {figure}{\numberline {5}{\ignorespaces Contribución de las variables a la segunda componente principal (Dim-2) del PCA.}}{54}{figure.caption.12}%
+\contentsline {figure}{\numberline {6}{\ignorespaces Gráfico de individuos del PCA: proyección de los municipios en el plano definido por las dos primeras componentes principales.}}{55}{figure.caption.13}%
+\contentsline {figure}{\numberline {7}{\ignorespaces Biplot del PCA: representación conjunta de variables (vectores) e individuos (municipios) en el plano de las dos primeras componentes principales.}}{55}{figure.caption.14}%
+\contentsline {figure}{\numberline {8}{\ignorespaces Gráfico de sedimentación (scree plot) del PCA: porcentaje de varianza explicada por cada componente principal.}}{56}{figure.caption.15}%
+\contentsline {figure}{\numberline {9}{\ignorespaces Método del codo para determinar el número óptimo de clusters (K): suma total de cuadrados intra-cluster (WCSS) en función de K para el año 2023.}}{56}{figure.caption.16}%
+\contentsline {figure}{\numberline {10}{\ignorespaces Análisis del número óptimo de clusters utilizando el método del codo.}}{56}{figure.caption.17}%
+\contentsline {figure}{\numberline {11}{\ignorespaces Tabla resumen de la validación multicriterio: valores de las métricas de calidad (Silueta, APN, AD, ADM, FOM, SSE) para los tres algoritmos evaluados.}}{57}{figure.caption.18}%
+\contentsline {figure}{\numberline {12}{\ignorespaces Esquema general del flujo de trabajo metodológico implementado en la investigación.}}{57}{figure.caption.19}%
+\contentsline {figure}{\numberline {13}{\ignorespaces Evolución temporal de las medidas de calidad de clustering para los tres algoritmos a lo largo del período de estudio (2016-2024).}}{58}{figure.caption.20}%
+\contentsline {figure}{\numberline {14}{\ignorespaces Identificación y distribución espacial de municipios pertenecientes al patrón de "envejecimiento avanzado/terciarización urbana".}}{59}{figure.caption.21}%
+\contentsline {figure}{\numberline {15}{\ignorespaces Consistencia temporal de los clusters identificados con el patrón de envejecimiento: análisis de persistencia mediante el índice de Jaccard.}}{60}{figure.caption.22}%
+\contentsline {figure}{\numberline {16}{\ignorespaces Frecuencia de aparición de variables distintivas en los clusters a lo largo del período de estudio.}}{60}{figure.caption.23}%
+\contentsline {figure}{\numberline {17}{\ignorespaces Representación del patrón 3 (ocupaciones agrícolas) identificado en el análisis de clusters para el año 2023.}}{61}{figure.caption.24}%
+\contentsline {figure}{\numberline {18}{\ignorespaces Agrupaciones de municipios por patrones de comportamiento, representadas con código de colores para facilitar la interpretación visual.}}{62}{figure.caption.25}%
+\addvspace {10\p@ }

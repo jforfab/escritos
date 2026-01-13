@@ -1,0 +1,182 @@
+\chapter{Metodología}
+
+\section{Enfoque general de la investigación}
+
+La presente investigación adopta un \textbf{enfoque metodológico mixto}, con un predominio cuantitativo, orientado al desarrollo, validación y aplicación de un \textbf{marco metodológico para el análisis de clustering multivariado en contextos espaciotemporales}. El carácter mixto del estudio se manifiesta en la combinación de:
+
+\begin{itemize}
+	\item Un componente teórico--metodológico, centrado en la formulación, comparación y validación de algoritmos de clustering no supervisado.
+	\item Un componente aplicado, en el que dicho marco es implementado sobre datos reales de la fuerza laboral cubana a nivel municipal, permitiendo evaluar su desempeño y utilidad práctica.
+\end{itemize}
+
+La investigación se inscribe dentro de la estadística aplicada y el análisis multivariado, con énfasis en técnicas de aprendizaje no supervisado y validación interna de agrupamientos. El objetivo no es establecer relaciones causales ni construir modelos predictivos, sino identificar, comparar y caracterizar estructuras latentes en datos complejos, así como evaluar su estabilidad y evolución temporal.
+
+\section{Diseño metodológico}
+
+El diseño metodológico es \textbf{no experimental}, \textbf{longitudinal} y \textbf{exploratorio--descriptivo}. No se manipulan variables ni se introducen tratamientos experimentales; el análisis se basa exclusivamente en datos observacionales provenientes de fuentes oficiales.
+
+Desde el punto de vista temporal, el estudio adopta un enfoque longitudinal por cortes, considerando cinco momentos de observación (2016, 2018, 2020, 2023 y 2024). Esta estructura permite analizar tanto la configuración de los perfiles municipales en cada año como su evolución y estabilidad a lo largo del período de estudio.
+
+El diseño general se organiza en etapas secuenciales, que constituyen el núcleo del marco metodológico propuesto:
+\ref{fig:esquema_trabajo}
+\begin{enumerate}
+	\item Obtención y procesamiento de los datos.
+	\item Construcción del perfil multivariado municipal.
+	\item Aplicación comparativa de algoritmos de clustering.
+	\item Validación interna multicriterio y selección del método óptimo.
+	\item Homologación temporal de los clusters.
+	\item Análisis espacial y temporal de los perfiles resultantes.
+\end{enumerate}
+
+\section{Materiales}
+Las fuentes fundamentales de información fueron la Bases de Datos de la Encuesta Nacional de Ocupación (ENO) correspondiente a los años 2016, 2018, 2023 y 2024 y los correspondientes cuestionarios, el Clasificador Nacional Uniforme de Ocupaciones (CNUO), para el entendimiento de los grandes grupos ocupacionales. La División Político Administrativo de Cuba (DPA).\\
+La Encuesta Nacional de Ocupación en su cuestionario abarca diversos aspectos, algunos no directamente relacionados con el objetivo del estudio (calcular la tasa de ocupación y desocupación) y puede alcanzar 250 preguntas, que luego son traducidas a variables ya codificadas según los criterios de los especialistas de la institución, por lo que fue necesario un preprocesamiento de la información y determinar las variables de interés para el análisis.\\
+El Clasificador Nacional Uniforme de Ocupaciones describe el estatus ocupacional de la población atendiendo a criterios internacionales provenientes del Clasificación Internacional Uniforme de Ocupaciones (CIUO), en la versión cubana se tienen en cuenta 10 grandes grupos para clasificar el estado ocupacional de la población.\\
+Acerca de la DPA, hay que saber que de ella se usan los códigos de los municipios; los cuales son números de cuatro cifras donde las dos primeras hacen referencia a la provincia y las otras a los municipios que pertenecen a ella. Estos valores son de gran importancia porque en Cuba hay municipios con el mismo nombre como San Luis uno es el 2109 (de la provincia Pinar del Río) y otro el 3403(de la provincia Santiago de Cuba). La determinación de la clave numérica se ha hecho de oeste a este y de norte a sur, tratándose de obtener la línea de continuidad más aproximada posible en el derrotero.\\
+Para el estudio se procedió a la construcción de una nueva Base de Datos con información de cada municipio, a partir de la información individual de los encuestados en el municipio. No se utilizó un sistema de gestión de bases de datos relacional tradicional (como MySQL o PostgreSQL). La base de datos se construyó como un conjunto de datos tabular (dataframe) estructurado y procesado programáticamente. Todo el proceso de construcción, limpieza, cálculo de agregados (medias, totales, etc.) y transformación de datos se realizó utilizando el lenguaje de programación R. La base de datos construida tiene en cuenta las siguientes variables:
+\begin{enumerate}
+	\item [1.]	Municipio, se incluye el código DPA del municipio
+	\item [2.]	Tamaño:  el tamaño muestral del municipio (será llamado total).
+	\item [3.]	Edad: edad media de los encuestados en el municipio (solo son elegible personas de más de 15 años)
+	De aquí en adelante aparecen las proporciones del número contabilizado sobre el tamaño muestral del municipio.
+	\item [4.]	Proporción de mujeres, cantidad de mujeres en el municipio sobre el tamaño de muestra del municipio. 
+	\item [5.]	Proporción del grupo 0, cantidad de personas en el CNUO como jubilados especiales sobre el tamaño de muestra del municipio. 
+	\item [6.]	Proporción del grupo 1, cantidad de Directores y gerentes sobre el tamaño de muestra del municipio. 
+	\item [7.]	Proporción del grupo 2, cantidad de profesionales científicos e intelectuales sobre el tamaño de muestra del municipio. 
+	\item [8.]	Proporción de grupo 3, cantidad de técnicos y profesionales de nivel medio sobre el tamaño de muestra del municipio. 
+	\item [9.]	Proporción del grupo 4, cantidad de empleados de oficina sobre el tamaño de muestra del municipio. 
+	\item [10.]	Proporción del grupo 5, cantidad de trabajadores de los servicios y vendedores de comercios y mercados sobre el tamaño de muestra del municipio. 
+	\item [11.]	Proporción del grupo 6, cantidad de agricultores y trabajadores calificados agropecuarios y pesqueros sobre el tamaño de muestra del municipio. 
+	\item [12.]	Proporción del grupo 7, cantidad de operarios y artesanos de artes mecánicas y de otros oficios sobre el tamaño de muestra del municipio. 
+	\item [13.]	Proporción del grupo 8, cantidad de operarios de máquinas sobre el tamaño de muestra del municipio. 
+	\item [14.]	Proporción del grupo 9, cantidad de trabajadores en ocupaciones elementales sobre el tamaño de muestra del municipio. 
+	\item [15.]	Ingresos en CUP, media de ingresos en moneda nacional.
+	\item [16.]	Ingresos en OM, media de ingresos en moneda internacional.
+	\item [17.]	Proporción de estatal, cantidad de trabajadores estatales sobre el tamaño de muestra del municipio.
+	\item [18.]	Proporción de jubilados, cantidad de jubilados sobre el tamaño de muestra del municipio. 
+	\item [19.]	Proporción de estudiantes, cantidad de estudiantes sobre el tamaño de muestra del municipio. 
+	\item [20.]	Horas trabajadas a la semana, media de horas trabajadas a la semana.
+	\item [21.]	Proporción de ocupados, cantidad de ocupados sobre el tamaño de muestra del municipio. 
+	\item [22.]	Proporción de desocupados, cantidad de desocupados sobre el el tamaño de muestra del municipio. 	
+\end{enumerate}
+
+Con estas variables se conforma una Base de datos resumen para cada uno de los años considerados, donde a cada uno de los 168 municipios corresponde una fila, es decir el nivel de agregación es municipal, y a cada una de 22 variables antes descritas corresponde una columna. Los valores se obtuvieron agregando los microdatos de la encuesta de ocupación para cada municipio.
+
+
+\subsection{Limpieza y agregación de los datos}
+
+El procesamiento de los datos se realizó íntegramente en el entorno estadístico \texttt{R}, siguiendo un flujo de trabajo reproducible. Las principales operaciones incluyeron:
+
+\begin{itemize}
+	\item Filtrado de la población objetivo (personas de 15 años o más).
+	\item Depuración de registros con información incompleta o inconsistente.
+	\item Agregación de los microdatos a nivel municipal para cada año de estudio.
+\end{itemize}
+
+Como resultado, se obtuvo para cada municipio y año un conjunto de indicadores representativos de la estructura de la fuerza laboral.
+
+\subsection{Selección de variables estructurales}
+
+El perfil multivariado municipal se construyó a partir de las 22 variables estructurales mencionadas, agrupadas en cuatro dimensiones principales:
+
+\begin{enumerate}
+	\item Composición ocupacional: proporciones de los grandes grupos ocupacionales según el Clasificador Nacional Uniforme de Ocupaciones.
+	\item Estructura demográfica y etaria: edad media de la fuerza laboral, proporción de jubilados o pensionados y proporción de estudiantes.
+	\item Condición de actividad: tasa de ocupación municipal.
+	\item Condiciones socioeconómicas: ingreso medio en moneda nacional, ingreso medio en moneda libremente convertible y proporción de empleo estatal.
+\end{enumerate}
+
+La selección prioriza variables de carácter estructural y comparables en el tiempo, excluyendo factores contextuales exógenos no disponibles de forma consistente en la fuente primaria.
+
+\subsection{Estandarización}
+
+Previo a la aplicación de los algoritmos de clustering, todas las variables fueron estandarizadas mediante valores $Z$ (media cero y desviación estándar unitaria). Esta transformación elimina el efecto de las distintas escalas de medición y garantiza que ninguna variable domine el proceso de agrupamiento por razones puramente métricas.\ref{cod:estandarizacion}
+
+\section{Algoritmos de clustering evaluados}
+
+Con el objetivo de evaluar la robustez del marco metodológico, se aplicaron y compararon tres enfoques de clustering particional, representativos de distintas estrategias de análisis multivariado. En los anexos se pueden apreciar los fragmentos esenciales de los codigos de los algoritmos empleados.\ref{cod:algoritmoA1} \ref{cod:algoritmoA2}\ref{cod:algoritmoA3}\\
+Además los dos métodos híbridos ofrecen análisis auxiliares que aportan información de mucho interés. 
+
+\subsection{K-means simple}
+
+El algoritmo K-means se utilizó como método base. Se aplicó directamente sobre la matriz de datos estandarizados, utilizando el algoritmo de Hartigan--Wong. Para mitigar la sensibilidad a la inicialización aleatoria, se emplearon 500 reinicios aleatorios en cada ejecución.\ref{cod:algoritmoA1} 
+
+\subsection{PCA + K-means}
+
+En este enfoque híbrido, el Análisis de Componentes Principales se utilizó como etapa previa de reducción de dimensionalidad. Se retuvieron las primeras cinco componentes principales, que explican más del 50\%\ref{fig:porcentaje_varianza} de la varianza total.\ref{cod:algoritmoA2}
+
+Posteriormente, se aplicó K-means sobre las puntuaciones factoriales, manteniendo la misma configuración que en el método base.
+
+\subsection{SOM + K-means}
+
+El tercer enfoque combina Mapas Auto--Organizados con K-means. En una primera etapa, se entrenó un SOM con una topología rectangular de $7 \times 7$ neuronas, preservando la estructura topológica de los datos. En una segunda etapa, se aplicó K-means con $K=7$ sobre los vectores de peso del SOM, generando superclústeres que definen los perfiles finales.\ref{cod:algoritmoA3}
+
+\section{Determinación del número de clusters}
+
+El número de clusters se fijó en $K=7$, a partir de un análisis exploratorio basado en métodos clásicos como el criterio del codo y la estabilidad de las soluciones\ref{fig:metodo_del_codo2023}\ref{fig:metodo_del_codo_optimal}. Mantener $K$ constante en todos los años y métodos es una decisión metodológica que favorece la comparabilidad entre enfoques y períodos.
+
+\section{Validación interna multicriterio}
+
+\subsection{Métricas de validación}
+
+La calidad de los agrupamientos se evaluó mediante un portafolio de métricas de validación interna, que capturan distintas dimensiones del desempeño de un clustering:\ref{fig:tabla_multicliterio}
+
+\begin{itemize}
+	\item Índice de Silueta.
+	\item Average Proportion of Non--overlap (APN).
+	\item Average Distance (AD).
+	\item Average Distance between Means (ADM).
+	\item Figure of Merit (FOM).
+	\item Sum of Squared Errors (SSE).
+\end{itemize}
+
+Estas métricas evalúan cohesión, separación, estabilidad y error intra--cluster, evitando depender de un único criterio.
+
+\subsection{Criterio de consenso multicriterio}
+Para cada año y cada métrica, los algoritmos fueron ordenados según su desempeño relativo. Se asignaron puntajes decrecientes y se agregaron a lo largo de métricas y años, obteniéndose un ranking global de desempeño. Este procedimiento constituye uno de los principales aportes metodológicos del trabajo.\\
+Considerando cada métrica como un criterio, se construyó un rango ordinal de consenso para determinar el algoritmo de segmentación más apropiado.\ref{fig:tabla_multicliterio} El criterio consistió en calificar con 3 puntos al mejor algoritmo según la métrica $i$, con 2 puntos al segundo mejor y con 1 punto al peor. Tener en cuenta que en algunas como en el índice de silueta es mejor el algoritmo que tiene mayores valores y en otras como SSE es mejor el que tiene menores valores.\\
+Luego de realizada la evaluación anual por métrica y algortimo. Se procede a calcular la media por metrica para definir qué algortimo es mejor según el criterio y luego a sumar los valores resultantes para \textbf{elegir el algortimo con mayor puntuación.}\\
+\begin{enumerate}
+	\item Para cada combinación año-métrica, se calcula el desempeño promedio de cada algoritmo. Sea \( \bar{m}_{ij} \) el valor promedio de la métrica de validación \( i \) (por ejemplo, Silueta) para el algoritmo \( j \), calculado a partir de múltiples réplicas para mitigar la aleatoriedad.
+	\item Para cada métrica \( i \), se asignan puntos a los algoritmos según su ranking de desempeño. Dado que el sentido de optimalidad difiere entre métricas (ej: maximizar Silueta, minimizar SSE), primero se estandariza la dirección: para métricas donde un valor menor es mejor, se considera el negativo del valor promedio \( -\bar{m}_{ij} \). Luego, se ordenan los algoritmos de mejor a peor desempeño y se asignan puntos \( p_{ij} \) de la siguiente forma:
+	\begin{itemize}
+		\item 3 puntos al algoritmo con mejor desempeño en la métrica \( i \).
+		\item 2 puntos al segundo mejor.
+		\item 1 punto al tercero (peor).
+	\end{itemize}
+	Así, \( p_{ij} \in \{1,2,3\} \).
+	\item Se calcula una puntuación global para cada algoritmo \( j \) sumando los puntos obtenidos en todas las métricas \( i \) consideradas:
+	\[
+	P_j = \sum_{i=1}^{N_{\text{métricas}}} p_{ij}.
+	\]
+	\item El algoritmo seleccionado por consenso multicriterio es aquel con la puntuación global máxima:
+	\[
+	j^* = \underset{j}{\arg\max} \, P_j.
+	\]
+\end{enumerate}
+
+
+
+\section{Estrategia de homologación temporal}
+
+Dado que las etiquetas de los clusters son arbitrarias y no comparables directamente entre años, se implementó una estrategia de homologación temporal basada en perfiles conceptuales. Para cada año, se caracterizaron los clusters según las variables en las que presentaban valores extremos relativos.\\
+Por ejemplo, los municipios clasificados de agrícolas tienen gran cantidad de trabajadores agrícolas y por lo tanto la proporción de trabajadores agrícolas es mayor con respecto a otros que no están en esa categoría.\\
+Para ello, se almacenó información acerca de las agrupaciones creadas mediante al algoritmo ganador. La cual consistía en por cluster y año registrar:
+\begin{enumerate}
+	\item Variables en las cuales: tiene mayores valores.
+	\item Variables en las cuales: tiene los segundos mayores valores.
+	\item Variables en las cuales: tiene los menores valores.
+	\item Variables en las cuales: tiene los segundos menores valores.
+\end{enumerate}
+\ref{tab:variables_interes}
+Con esta forma de almacenar los resultados de las clasificaciones se tiene hecho un paso previo al análisis de los resultados de las clasificaciones. Pero para una mejor comprensión y agilización de la analítica es recomendable primero elegir a criterio las variables relacionadas con el patrón de comportamiento que se desea estudiar y luego proceder a filtrar según los clusteres que destacan en las variables de estudio según como se muestra en la imagen.\ref{fig:cluster_envejecidos}(Donde se filtra por los clusteres que tienen mayores valores en edad y mayores proporciones de jubilados.)\\
+Se puede notar que en esta fase se agrupan varios clusteres para analizar un patrón de interés. En las siguientes secciones se explicará que ventajas trae esto.\\
+
+La similitud entre clusters de años consecutivos se evaluó mediante el índice de Jaccard, permitiendo rastrear la continuidad y transformación de los perfiles a lo largo del tiempo.\ref{fig:Consistenciaclustersenvejecidos}\\
+Con Jaccard se evalúan dos a dos las variables coincidentes de las agrupaciones similades año atras año. Y los elementos coincidentes de las agrupaciones similares. Volviendo a las variables se tiene el análisis de la frecuencias de apariciones de cada variable secundaria al patrón de estudio.\ref{fig:frecuencia_variables}.
+
+\section{Consideraciones finales del capítulo}
+
+El conjunto de procedimientos descritos conforma un marco metodológico integral, reproducible y extensible, diseñado para el análisis espaciotemporal de poblaciones multivariadas. Hay que tener en cuenta que en este esquema el opjetivo principal no es definir qué combinación es mejor para el analisis; sino que con cada enfoque ofrecerle al analista un conjunto de herramientas que lo apoyen en la toma de desiciones. Esto se puede ver en los análisis secundarios de los anexos en los cuales hay información de interés obtenida a través de PCA, que supuestamente había sido desechado.\\
+ En el capítulo siguiente se presentan los resultados derivados de la aplicación de este marco al caso de la fuerza laboral cubana.
+\ref{fig:esquema_trabajo}

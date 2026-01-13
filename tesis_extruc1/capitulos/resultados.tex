@@ -1,0 +1,59 @@
+\chapter{Resultados}
+En este capítulo se verá como la aplicación de la metodología de análisis diseñada ayuda al entendimiento de las clasificaciones obtenidas mediante el proceso de aglomeración. Así como también a su homologación temporal, para el posterior análisis longitudinal.
+
+\section{Resultados derivados de la aplicación del marco metodológico}
+Lo primero que se obtiene de la aplicación del método, es una etiqueta numérica que indica la pertenencia a un cluster de cada observación por método. Es decir, se agrupa con el algoritmo k-means(A1), PCA+k-means (A2) y SOM+k-means(A3).\\
+En los mapas se puede ver cada clasificación.\\
+Además, se hace una recolección de datos auxiliares que van a servir de insumo para las siguientes fases. Estos son:
+\begin{enumerate}
+	\item Listado de clasificaciones de municipios por año.
+	\item Listado de las 4 categorías de variables destacadas por cluster y año.
+	\item Listado de las evaluaciones en las distintas métricas de calidad empleadas por año.
+\end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%
+\section{Resultados de la validación y selección del método de clustering}
+En el presente trabajo con el uso de la información disponible se concluyó que SOM+k-means era el resultado de agrupación recomendado para el análisis longitudinal con los municipios de Cuba por cumplir con el hecho de ser el algoritmo con mejor comportamiento. Pero para la aplicación de la metodología es necesario determinar de antemano qué patrones se van a estar identificando. Y para ello se tomó del análisis de componentes principales del 2023 los elementos necesarios.\\
+
+Con la visualización del gráfico de las variables representado \ref{fig:graph_variables_PCA}, se puede notar que estas se dividen en tres grandes grupos
+\begin{enumerate}
+	\item A la izquierda tenemos a proporción-grupo0 y edad.
+	\item A la derecha y en direcciones similares están destacando: la proporción de jubilados, de grupo 5, 8, 3, 2, 4 ,1, ingresos en moneda nacional, porporción estatal, de ocupados.
+	\item Apuntando hacia abajo a la variable proporción grupo 6, lo cual se traduce a que no está correlacionada con las anteriores.
+\end{enumerate}
+Con este análisis previo va se puede inferir que lo que se va a estar trabajando por año es el comportamiento de al menos 3 grupos de patrones; más precisamente, las variables que tienen más correlación entre sí se agrupan en tres grandes grupos. Pero para optener más evidencias se toma como guía los resultados del gráfico  \ref{fig:graph_individuals.PCA} en el cual se pueden ver 4 grupos claramente diferenciados, sin la necesidad de aplicación de ningún método ya mencionado. Destacan entre las observaciones códigos como 3501, 2315,2501 y 3510 que son los correspondientes a los municipios:
+El Salvador, Guantánamo; Cotorro, La Habana; Matanzas, Matanzas y Niceto Pérez, Guantánamo. Estos últimos están un poco aislados, son atípicos del 2023.\\
+En resumen, por lo visto a través de PCA, los grandes patrones que se pueden perseguir por año son: \\
+\begin{enumerate}
+	\item Clusteres con gran proporción de trabajadores agrícolas (grupo6)
+	\item Clusteres con grandes proporciones en ocupaciones, elementales, servicios, sector estatal.
+	\item Clusteres con grandes edades medias.
+\end{enumerate}
+Todo está en dependencia del objetivo de la investigación en cuestión, porque también se pueden ver combinaciones entre estos patrones para detectar comportamientos típicos de alguna región de interés.
+
+
+\subsection{Resultados del agrupamiento multivariado para el año 2016}
+ Se procedió a la realización de un análisis previo con la clasificación optenida en este año para a partir de allí detectar los patrones que se van a seguir a través de los años. Esta parte fue crítica, pues depende mucho del criterio del analista pero con un buen apoyo en el análisis de componentes se pueden optener elementos necesarios.\\
+
+
+
+\subsection{Configuración general de los clusters}
+Filtrando por los patrones detectados se optuvo como resultado que \ref{tab:variables_2016}\ref{tab:variables_2018}\ref{tab:variables_2023}\ref{tab:variables_2020}\ref{tab:variables_2024}:
+\begin{enumerate}
+	\item Patrón 1 (clusteres destacatos por grandes edades y gran proporción en grupo 0): C4 
+	\item Patrón 2 (clusters destacados por altas proporciones de jubilados, trabajadores en grupos 1,2,3,4,5,8): C1, C3 y C5.
+	\item Patrón 3 (clusteres destacados por las ocupaciones agrícolas, grupo 6): C6.
+	\item Patrón 4 (mixto, clusteres que aparecen en más de un patrón ): C7(con el 1 y el 2) y C2 (con el 2 y el 3).
+\end{enumerate}
+La conclusión que se puede sacar de esto es que en 2016, hay cuatro principales caracterízaciones geoespaciales de la distribución de la fuerza laborar. La cual, tiene un conjunto de factores determinantes que son las edades, la presencia de ocupaciones elementales, científicas, de dirección y servicios; y por otro lado muy aislado la presencia de ocupaciones agrícolas.\\
+Por la parte matemática, el uso de k-means se puede hacer de una manera más eficiente. Con esta metodología se corrige si se seleciona un k por encima del valor necesario para realizar la caracterización de la población de estudio. Ya que al detectarse los patrones de comportamiento, se describen y reagrupan los clusteres que fueron separados innecesariamente.
+
+
+\section{Análisis temporal de los perfiles municipales}
+ El análisis temporal es solo la repetición del procedimiento anterior luego de haber fijado un patrón de interés. Es decir, luego de haber determinado un conjunto de variables en las cuales la agrupación que se quiere caracterizar es diferente al resto de las agrupaciones.\\
+Con ellas se toman las variables de cada patrón similar anual y se calcula la similitud con el índice de Jaccard. Y luego se toman las observaciones y se calcula también la similutud. \ref{fig:agrupaciones_colores} 
+
+\section{Síntesis operativa de los resultados}
+El analista de esta forma puede orientar su investigación y encontrar de manera más eficiente la cantidad de cluster necesaria para segmentar una población de estudio. El hiperparámetro $k$, debe ser un poco mayor para con la búsqueda de patrones luego ajustarlo. Con esto también se logra que cuando se tengan muchos clusters en la población saber que los más pequeños tienen solo una gran variedad de variables con valores extremales.\\
+Es muy interesante como se comporta la evolución de ciertas aglomeraciones, de las cuales con la medidad de Jaccard se puede ver la tasa de persistencia temporal de las caracterísitcas investigadas.

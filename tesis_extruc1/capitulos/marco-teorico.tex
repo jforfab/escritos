@@ -1,0 +1,639 @@
+%
+%El desarrollo de metodologías robustas para el análisis de poblaciones multivariadas constituye un área de investigación activa en estadística y minería de datos. En particular, la caracterización de estructuras latentes en datos complejos —multidimensionales, con componentes espaciales y longitudinales— requiere de enfoques que integren técnicas de agrupamiento no supervisado (clustering) con esquemas de validación rigurosos y estrategias para el análisis comparativo en el tiempo. El presente capítulo revisa el estado del arte en tres dimensiones interconectadas: (i) los algoritmos de clustering particional, con énfasis en el algoritmo K-means y sus variantes híbridas con técnicas de reducción de dimensionalidad y preservación topológica; (ii) las métricas y protocolos para la validación y comparación de agrupamientos; y (iii) los desafíos y enfoques para el análisis longitudinal de clusters, donde la arbitrariedad en el etiquetado obstaculiza la comparabilidad temporal. La revisión se complementa con una síntesis de aplicaciones relevantes en el estudio de fuerzas laborales, incluyendo experiencias en el contexto cubano. El objetivo final es establecer los fundamentos teóricos que justifican el desarrollo de un marco metodológico integrado para la caracterización espaciotemporal de poblaciones multivariadas, marco que será propuesto y aplicado en los capítulos subsiguientes.\\
+%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Fundamentos Teórico-Metodológicos}
+\label{cap:marco-teorico}
+
+\section{Introducción}
+\label{sec:marco-introduccion}
+
+El análisis de poblaciones multivariadas mediante técnicas de agrupamiento no supervisado (\emph{clustering}) constituye un área fundamental en estadística y minería de datos. La caracterización de estructuras latentes en datos complejos —multidimensionales, con componentes espaciales y longitudinales— requiere de enfoques metodológicos que integren algoritmos de \emph{clustering} robustos, esquemas de validación multicriterio y estrategias para el análisis comparativo temporal. El presente capítulo establece los fundamentos teórico-metodológicos que sustentan la investigación, organizándose en tres partes principales: (i) los algoritmos de \emph{clustering} particional, con énfasis en el algoritmo K-medias y sus variantes híbridas; (ii) las métricas y protocolos para la validación y comparación de agrupamientos; y (iii) los desafíos y enfoques para el análisis longitudinal de \emph{clusters}. La revisión se complementa con una síntesis de aplicaciones relevantes en el estudio de fuerzas laborales, identificando la brecha metodológica que justifica el desarrollo del marco propuesto en esta tesis.
+
+%\part{Algoritmos de Clustering para Datos Multivariados}
+
+\section{El Problema de Clustering Particional como Optimización}
+\label{sec:problema-clustering}
+
+El \emph{clustering} particional busca dividir un conjunto de $n$ observaciones, descritas por $p$ variables, en $K$ grupos disjuntos (clusters) de modo que las observaciones dentro de cada grupo sean más similares entre sí que con las de otros grupos. Formalmente, sea $\mathbf{X} = \{\mathbf{x}_1, \mathbf{x}_2, \ldots, \mathbf{x}_n\}$ el conjunto de observaciones, donde cada $\mathbf{x}_i \in \mathbb{R}^p$. El objetivo es encontrar una asignación $\mathcal{C}: \{1,\ldots,n\} \rightarrow \{1,\ldots,K\}$ que minimice una función de disimilitud intra-cluster.
+\cite{DataMiningAlgorithmsInR}\cite{ran2021novel} \cite{ghazal2021performances}\cite{abdullah2022application}\cite{likas2003global}
+Para datos numéricos y usando la distancia euclidiana, el problema del \emph{clustering} particional óptimo puede formularse como:
+
+\begin{equation}
+	\label{eq:problema-general}
+	\min_{\mathcal{C}, \{\boldsymbol{\mu}_k\}_{k=1}^K} \sum_{k=1}^K \sum_{i: \mathcal{C}(i)=k} \|\mathbf{x}_i - \boldsymbol{\mu}_k\|^2
+\end{equation}
+
+donde $\boldsymbol{\mu}_k \in \mathbb{R}^p$ es el centroide del cluster $k$. Esta formulación es \textbf{NP-duro} en su generalidad, por lo que en la práctica se emplean algoritmos heurísticos iterativos.
+\subsection{Medidas de distancia}
+
+Todos los métodos de clustering tienen una cosa en común, para poder llevar a cabo las agrupaciones necesitan definir y cuantificar la similitud entre las observaciones. El término distancia se emplea dentro del contexto del clustering como cuantificación de la similitud o diferencia entre observaciones. Si se representan las observaciones en un espacio n-dimensional, siendo $n$ el número de variables asociadas a cada observación, cuando más se asemejen dos observaciones más próximas estarán, de ahí que se emplee el término distancia. La característica que hace del clustering un método adaptable a escenarios muy diversos es que puede emplear cualquier tipo de distancia, lo que permite al investigador escoger la más adecuada para el estudio en cuestión. A continuación, se describen algunas de las más utilizadas.\\
+
+\textbf{Distancia euclídea:}
+\[ d(x,y)=\sqrt{\sum_{i=1}^{n}(x_{i}-y_{i})^{2}} \]
+\cite{alamuri2014survey} Se hace una revisión de los métodos para medir similitud en datos categóricos. En el artículo las agrupan en dos grupos: las libres de contexto y las sensibles al contexto.\\
+
+\textbf{Distancia de Manhattan:}\\
+La distancia de Manhattan, también conocida como taxicab metric, rectilinear distance o L1 distance, define la distancia entre dos puntos $p$ y $q$ como la sumatoria de las diferencias absolutas entre cada dimensión. Esta medida se ve menos afectada por outliers (es más robusta) que la distancia euclídea debido a que no eleva al cuadrado las diferencias.
+\[ d(x,y)=\sum_{i=1}^{n}|x_{i}-y_{i}| \]
+
+\textbf{Distancia por correlación:}
+
+La distancia basada en correlación se define como:
+\[
+d(x,y) = 1 - r_{xy}
+\]
+donde $r_{xy}$ es el coeficiente de correlación de Pearson:
+
+\[
+r_{xy} = \frac{\sum\limits_{i=1}^{n}(x_i - \bar{x})(y_i - \bar{y})}
+{\sqrt{\sum\limits_{i=1}^{n}(x_i - \bar{x})^2 \cdot \sum\limits_{i=1}^{n}(y_i - \bar{y})^2}}
+\]
+
+\textbf{Propiedades:}
+\begin{itemize}
+	\item $n$: número de observaciones
+	\item $x_i, y_i$: valores individuales de las variables
+	\item $\bar{x}, \bar{y}$: medias muestrales
+	\item $r_{xy} \in [-1, 1]$: correlación entre variables
+	\item $d(x,y) \in [0, 2]$: distancia resultante
+\end{itemize}
+
+Esta medida es particularmente útil cuando la similitud se define en términos de \textbf{patrón o forma} y no de magnitud o desplazamiento, ya que la correlación cuantifica la relación lineal entre variables independientemente de su escala.
+
+\textbf{Distancia coseno:}\\
+Es una medida de similitud entre vectores que ya es conocida que va entre $0$ y $1$.
+\[ \cos(x,y)=\frac{x\cdot y}{||x|| ||y||} \]
+Estas medidas de distancias antes mencionadas, son las más utilizadas como base para los distintos métodos de clasificación pero en este trabajo solo se utiliza la medida euclidiana.\\
+
+%
+%\section{Algoritmo K-medias y sus Variantes}
+%\label{sec:kmeans}
+
+\subsection{Formulación Matemática del Algoritmo K-medias}
+\label{subsec:kmeans-formulacion}
+
+El algoritmo K-medias es la heurística más utilizada para resolver el problema de optimización~\eqref{eq:problema-general}. Dado un número fijo de clusters $K$, el algoritmo alterna entre dos pasos hasta la convergencia:
+
+\begin{enumerate}
+	\item \textbf{Paso de asignación:} Cada observación $\mathbf{x}_i$ se asigna al cluster cuyo centroide sea más cercano:
+	\[
+	\mathcal{C}^{(t)}(i) = \arg\min_{k \in \{1,\ldots,K\}} \|\mathbf{x}_i - \boldsymbol{\mu}_k^{(t)}\|^2
+	\]
+	
+	\item \textbf{Paso de actualización:} Los centroides se recalculan como la media de las observaciones asignadas a cada cluster:
+	\[
+	\boldsymbol{\mu}_k^{(t+1)} = \frac{1}{|\mathcal{C}_k^{(t)}|} \sum_{\mathbf{x}_i \in \mathcal{C}_k^{(t)}} \mathbf{x}_i
+	\]
+	donde $\mathcal{C}_k^{(t)} = \{\mathbf{x}_i : \mathcal{C}^{(t)}(i) = k\}$.
+\end{enumerate}
+
+La función objetivo que se minimiza es la suma total de cuadrados intra-cluster (WCSS, por sus siglas en inglés):
+
+\begin{equation}
+	\label{eq:wcss}
+	\text{WCSS} = \sum_{k=1}^K \sum_{\mathbf{x}_i \in \mathcal{C}_k} \|\mathbf{x}_i - \boldsymbol{\mu}_k\|^2
+\end{equation}
+
+El algoritmo garantiza convergencia a un mínimo local, pero la calidad de la solución depende críticamente de la inicialización de los centroides \citep{likas2003global}. Para mitigar este problema, se emplean estrategias como múltiples reinicios (\emph{nstart}) o inicializaciones inteligentes.
+
+\subsection{Limitaciones y Consideraciones Prácticas}
+\label{subsec:kmeans-limitaciones}
+
+El algoritmo K-medias presenta varias limitaciones bien documentadas en la literatura \cite{gomezmejora_kmeans}\cite{neira2021alternativas}:
+
+\begin{itemize}
+	\item \textbf{Sensibilidad a valores atípicos:} Los centroides como medias aritméticas son influenciados por observaciones extremas.
+	\item \textbf{Forma esférica de clusters:} Asume implícitamente que los clusters son hiperesféricos y de tamaño similar.
+	\item \textbf{Necesidad de especificar $K$:} Requiere conocimiento \emph{a priori} del número de clusters.
+	\item \textbf{Dependencia de la escala:} Variables con mayor varianza dominan la distancia euclidiana.
+\end{itemize}
+
+
+\section{Variante Híbrida: PCA-K-medias}
+\label{subsec:pca-kmeans}
+
+La combinación de Análisis de Componentes Principales (PCA) con K-medias busca mitigar problemas de dimensionalidad y multicolinealidad. Por eso se hizo una revisión del estado del arte acerca del las componentes principales y las ventajas de su uso. las cuales no se limitan solamente a la reducción de dimensionalidad, sino que también apoyan al entendimiento de las relaciones entre las variables y el análisis del comportamiento de las observaciones.\\
+
+El PCA resuelve el problema de maximización de varianza proyectada:
+
+\begin{equation}
+	\label{eq:pca}
+	\max_{\mathbf{u}} \mathbf{u}^\top \boldsymbol{\Sigma} \mathbf{u} \quad \text{sujeto a} \quad \|\mathbf{u}\| = 1
+\end{equation}
+
+donde $\boldsymbol{\Sigma}$ es la matriz de covarianza de $\mathbf{X}$. Los autovectores $\mathbf{u}_1, \ldots, \mathbf{u}_q$ correspondientes a los $q$ mayores autovalores definen un subespacio de menor dimensionalidad que preserva la mayor variabilidad \citep{jolliffe2016.pdf}.
+
+La estrategia PCA-K-medias consta de dos etapas:
+\begin{enumerate}
+	\item Proyección de los datos originales sobre las primeras $q$ componentes principales.
+	\item Aplicación de K-medias en el espacio reducido $\mathbb{R}^q$.
+\end{enumerate}
+
+Esta aproximación reduce ruido y redundancia, mejorando la estabilidad del \emph{clustering} en presencia de variables correlacionadas \citep{cihangir2022reading}.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Detalles teóricos del PCA}
+Esta técnica fue desarrollada por Hotelling (1933) luego de su origen por Karl Pearson (1901). Una de las preguntas que componentes principales busca responder es la de cómo combinar un conjunto de datos de forma tal que de ellos se obtenga un resumen general. Lo cual corresponde al objetivo principal de su aplicación, la reducción de la dimensionalidad de los datos.
+Todo esto en primera instancia es logrado con una combinación linear estandarizada (SLC), por sus siglas en inglés, de los datos. Se logra al multiplicar los datos $X$ con una matriz de pesos W, de ahí salen casos particulares como la media.
+Sea $X$ matriz de datos y $W$ vector de pesos. Una combinación lineal puede ser $W^{t}X$, que en el caso de SLC, cumple con la propiedad:
+\[ \sum W_{i}=1 \]
+(en lo sucesivo este vector de pesos le llamaremos A)\\
+En la construcción de modelos, es esencial PCA, pues con él se puede buscar la SLC que tiene mayor varianza, lo cual ayuda a aislar las variables que más aportan a un modelo.\\
+%%%%
+\cite{Jolliffe2016.pdf}
+Para su realización, se comienza partiendo de que se tiene una matriz de datos numérica $X$, con $n $ filas y $p$ columnas.
+\[ X_{n\times p}=\begin{pmatrix}
+	x_{11} & x_{12} & ... & x_{1p}\\
+	x_{21} & x_{22} & ... & x_{2p}\\
+	... & ...& ... & ...\\
+	x_{n1} & x_{n2} & ... & x_{np}\\
+\end{pmatrix}=
+(X_{1}, X_{2}, ..., X_{p})
+\]
+siendo $X_{j}$ columnas de la matriz de datos,
+\[ X_{j}=\begin{pmatrix}
+	x_{1j}\\
+	x_{2j}\\
+	...\\
+	x_{nj}
+\end{pmatrix} \]
+Luego se comienza el proceso de búsqueda de una combinación lineal con las columnas de la matriz $X_{n\times p}$ que maximice la varianza de
+\[ \sum_{j=1}^{p}a_{j}x_{j}=X_{a} \]
+$a$ un vector de constantes de la forma $A=(a_{1},...,a_{p})^{t}$.\\
+La varianza de cualquier combinación lineal tiene dada por la fórmula 
+\[ Var(X_{a})=A^{t}SA \]
+donde $S$ es la matriz de las covarianzas  asociada a $a$.\\
+Es importante recordar que la fórmula de la covarianza es la siguiente:
+\begin{equation}
+	Cov(x,y)=\dfrac{\sum_{i=1}^{n}(x_{i}-\overline{x})(y_{i}-\overline{y})}{n-1} 
+	\label{covarianza}
+\end{equation}
+y que también
+\[ Cov(x,x)=Var(x) \]
+De ahí sale que la matriz de covarianzas se construye de la siguiente forma
+\[ S=
+\left(\begin{matrix}
+	Var(X_{1}) & Cov(X_{1},X_{2})& ...& Cov(X_{1},X_{p})\\
+	Cov(X_{2},X_{1}) & Var(X_{2}) &... & Cov(X_{2},X_{p})\\
+	... & ... & ... & ...\\
+	Cov(X_{p},X_{1}) & Cov(X_{p},X_{2}) &... & Var(X_{p})
+\end{matrix}\right) \]
+al aplicar la fórmula [\ref{covarianza}] en esta matriz obtenemos:
+\begin{equation}
+	S=
+	\dfrac{1}{n-1}
+	\begin{pmatrix}
+		\sum (x_{i1}-\overline{X}_{1})^{2} & \sum (x_{i1}-\overline{X}_{1})(x_{i2}-\overline{X}_{2}) & ... & \sum (x_{i1}-\overline{X}_{1})(x_{ip}-\overline{X}_{p})\\
+		\sum (x_{i2}-\overline{X}_{2})(x_{i1}-\overline{X}_{1}) & \sum (x_{i2}-\overline{X}_{2})^{2} & ... & \sum (x_{i2}-\overline{X}_{2})(x_{ip}-\overline{X}_{p})\\
+		...				          & 		 	...	    ... & .... &					...				\\
+		\sum (x_{ip}-\overline{X}_{p})(x_{i1}-\overline{X}_{1}) & \sum (x_{ip}-\overline{X}_{p})(x_{i2}-\overline{X}_{2}) & ... & \sum (x_{ip}-\overline{X}_{p})^{2}
+	\end{pmatrix}
+	\label{covarianzas_desarrollado}
+\end{equation}
+
+todas las sumatorias mostradas van de $i=1$ a $i=p$.\\
+Ahora si hacemos un pequeño cambio a la matriz de los datos, centrar los datos, esto es:
+\[ x^{*}=x_{ij}-\overline{X}_{j} \]
+La matriz de datos se llamaría $X^{*}$
+\[ X^{*}_{n\times p}=\begin{pmatrix}
+	x^{*}_{11} & x^{*}_{12} & ... & x^{*}_{1p}\\
+	x^{*}_{21} & x^{*}_{22} & ... & x^{*}_{2p}\\
+	... & ...& ... & ...\\
+	x^{*}_{n1} & x^{*}_{n2} & ... & x^{*}_{np}\\
+\end{pmatrix}
+\]
+Al multiplicar $X^{*t}X^{*}$, se tiene
+
+\begin{equation}\label{covarianza_centrada}
+	=
+	\begin{pmatrix}
+		x^{*}_{11} & x^{*}_{21} & ... & x^{*}_{n1}\\
+		x^{*}_{12} & x^{*}_{22} & ... & x^{*}_{n2}\\
+		... & ...& ... & ...\\
+		x^{*}_{1p} & x^{*}_{2p} & ... & x^{*}_{np}\\
+	\end{pmatrix}
+	\cdot
+	\begin{pmatrix}
+		x^{*}_{11} & x^{*}_{12} & ... & x^{*}_{1p}\\
+		x^{*}_{21} & x^{*}_{22} & ... & x^{*}_{2p}\\
+		... & ...& ... & ...\\
+		x^{*}_{n1} & x^{*}_{n2} & ... & x^{*}_{np}\\
+	\end{pmatrix}
+	=
+	\begin{pmatrix}
+		\sum (x^{*}_{i1})^{2} & \sum x^{*}_{i1}x^{*}_{i2} & ... & \sum x^{*}_{i1}x^{*}_{ip}\\
+		\sum x^{*}_{i2}x^{*}_{i1} & \sum (x^{*}_{i2})^{2} & ... & \sum x^{*}_{i2}x^{*}_{ip}\\
+		... & ...& ... & ...\\
+		\sum x^{*}_{ip}x^{*}_{i1} & \sum x^{*}_{ip}x^{*}_{i2} & ... & \sum (x^{*}_{ip})^{2}\\
+	\end{pmatrix}
+\end{equation}
+\[ =S(n-1) \]
+
+Al observar (\ref{covarianzas_desarrollado}) y (\ref{covarianza_centrada}), se puede llegar a una importante conclusión: de que la matriz de covarianzas es la misma para $X$ y para $X^{*}$.\\
+\textbf{Problema de optimización implícito en PCA}\\
+Entonces, identificar la combinación lineal que maximice la varianza, es equivalente a obtener un vector $A$ p-dimensional que maximice la forma cuadrática $A^{t}SA $. Para que este problema tenga solución bien definida, debe ser agregada una restricción, la de existencia de vectores normales unitarios.\\
+%\textbf{Problema implícito:}
+\[ \max_{A} A^{t}SA  \]
+sujeto a:
+\[ A^{t}\cdot A =1 \]
+El problema es equivalente a maximizar
+%\[ A^{t}\cdot S\cdot A - \lambda(A^{t}A-1) \]
+\[ A^{t}S A - \lambda(A^{t}A-1) \]
+donde $\lambda$ es un multiplicador de Lagrange, que diferenciando con respecto al vector $A$, e igualando al vector nulo 
+\[ SA-\lambda A=0 \Leftrightarrow SA=\lambda A \]
+para el caso de $p=1$, se puede ver más fácil, ya que estaremos trabajando con escalares y variables
+\[ f(a,\lambda)=a^{t}Sa-\lambda (a^{t}a-1) = Sa^{2}-\lambda a^{2}- \lambda\]
+\[ \frac{\partial f}{\partial a}=2Sa-2\lambda a \]
+\[ 2Sa-2\lambda a=0 \]
+\[ Sa =\lambda a \]
+Se concluye que $\lambda$ es el correspondiente valor propio de la matriz de covarianza $S$.\\
+En particular, en este procedimiento son interesantes los mayores valores propios de la matriz de covarianzas, ya que estos son las varianzas de las combinaciones lineales definidas por los vectores propios $a$
+\[ Var(X_{A})=A'SA=\lambda A^{t}A=\lambda \]
+Tener en cuenta que cualquier $p\times p$ matriz real simétrica, como la matriz de covarianzas $S$, tiene exactamente $p$ valores propios reales. 
+Estos autovalores son los $\lambda_{k}$ con $k=1,...,p$; y sus correspondientes autovectores, los cueles pueden ser definidos para formar un conjunto ortogonal de vectores de coeficientes. Ellos pueden ser usados para demostrar que todo conjunto de autovectores de $S$, son solución del propblema de obtener $p$ nuevas combinacione lineales 
+\[ X_{A_{k}}=\sum_{j=1}^{p}a_{jk}x_{j} \]
+Las cuales sucesivamentes maximizan la varianza. Sujeta a una incorrelación con las combinaciones lineales anteriores, que se ve con
+\[ Cov(X_{a_{k}},X_{a_{k'}})=0 \]
+esta dada por \[ A^{t}_{k'}S_{A_{k}}=\lambda_{k}A^{t}_{k'}A_{k}=0\hspace{1cm} \text{si}\hspace{1cm} k'\neq k \]
+Esas combinaciones lineales son conocidas como \textbf{componentes principales}($X_{A_{k}}$) de la matriz $X$. No se deben confundir con los autovectores $A_{k}$. En la terminología de PCA, los autovectores (o vectores propios), son comúnmente llamados PC loadings (así se va a encontrar en la paquetería informática, lo cual se entiende como pesos o cargas de cada variable en la componente). Y se tiene también, que los elementos de las combinaciones lineales $X_{A_{k}}$, son llamados PC-scores (puntueciones) que son los valores que cierto individuo debe alcanzar bajo cierta PC.\\
+Existen muchas formas de obtener las componentes principales; este método que se está abordando a grandes razgos, es el método simple, pero también está variantes más rápidas, otras más robustas adaptadas para distintas situaciones que se pueden presentar en el conjunto de datos.\\
+%%%%%%%%%%%%%%%%%%%%%
+Para un trabajo más eficiente se hace uso de la ya demostrada igualdad de la matriz de covarianzas de los datos centrados a los datos originales((\ref{covarianzas_desarrollado}) y (\ref{covarianza_centrada})); relación que hace el trabajo computacionamente más eficiente. Escribiendo $X^{*}$ como $Y$
+\[ Y=ULA^{t} \]
+donde $U_{n\times r}$, y $A_{p\times r}$ son matrices ortonormales, esto es
+\[ U^{t}U=I_{r}=A^{t}A \hspace{1cm}\text{la matriz identidad de orden $r$}\]
+$r\leq \min(p,n)$, $r $ se corresponde al rango de $Y_{n\times p}$. Y $L_{r\times r}$ matriz diagonal con valores propios en la diagonal.\\
+Como $Y=X^{*}$, y dada la ortonormalidad de $A$
+\[ X^{*}A=ULA^{t}A=UL \]
+son las componentes principales de $X^{*}$.\\
+Se tiene que las varianzas de las componentes principales están dadas por los valores propios de $X^{*}$ divididas por $n-1$
+\[ (n-1)S=X^{*t}X^{*}=(ULA^{t})^{t}(ULA^{t}) \]
+\[ =ALU^{t}ULA^{t} \]
+\[ =AL^{2}A^{t} \]
+la más conocida como descomposición espectral. Por lo tanto, PCA es equivalente a la búsqueda de la descomposición en valores propios de la matriz de datos centrada $X^{*}$.
+\\
+\textbf{Detalles de interes:}\\
+Como tenemos una equivalencia entre PCA y SVD(Singular Value Descomposition), esto implica un conjunto de interesantes propiedades geométricas heredadas de SVD en el PCA. Destaca la de poder encontrar la mejor aproximación en un espacio q-dimensional de los datos originales provenientes de un espacio p-dimensional.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+La calidad de cualquier q-dimensional aproximación puede ser medida por la varianbilidad asociada con el conjunto de PC. De hecho, la suma de las varianzas de las $p$ variables originales es la traza de la matriz de las covarianzas $S$.\\
+\textbf{Proporción de varianza total}
+\[ \pi_{j}=\frac{\lambda_{j}}{\sum_{j=1}^{p}\lambda_{j}}=\frac{\lambda_{j}}{tr(S)} \]
+donde $tr(S)$, es la traza de $S$.\\
+Esta medida es usualmente expresada porcentualmente 
+\[ \sum_{j\in S}\pi_{j}\times 100\% \]
+de esta forma, calculando la proporción de la varianza acumulada, se puede determinar cuantas PC acumulan cierto porciento de variabilidad total y así convenientemente, se puede ir simplificando los análisis.\\
+\textbf{Interpretación de un biplot}\\
+Una de las representaciones gráficas más importantes son los biplots. Estos sintetizan una gran variedad de información esencial como son las variables más influyentes en cada componente y las correlaciones entre sí. \cite{18-22_Fernando+D.+Pongoh.pdf} y \cite{2763.pdf}\\
+%En estos gráficos se representa de forma sintetizada la información obtenida de la descomposición SVD. Se parte de una matriz $X^{*}$ la cual tiene los mismos valores que $X$, lo que centrados, esto es restar la media por columna. Y se sustituye por una aproximación $X^{*}_{q}$ de rango $q$; que puede ser escrita 
+%\[ X^{*}_{q}=GH' \]
+%donde $G=U_{q}$ y $H=A_{q}L_{q}$. Las $n$ filas de $G$, $g_{i}$, definen cada punto de los individuos. Las $p$ columnas de $H$, $h_{j}$, define cada variable que es representada por vectores. Es importante tener en cuenta que en estas representaciones, pequeñas varianzas son representadas con pequeños vectores.\\
+%De interés es las variables más influyentes y el comportamiento gráfico de las observaciones.\cite{Jolliffe2016.pdf}
+\cite{gabriel1971biplot}Artículo donde se explica que toda matriz de rango dos puede ser representada gráficamente en un biplot, y las de rango mayor que dos como una aproximación a una de rango dos. Entre los principales aspectos que se analizan con este tipo de gráficos están:
+\begin{enumerate}
+	\item Distancias entre unidades, muy útil para el posterior análisis de cluster.
+	\item Muestra las varianzas y las correlaciones entre variables.
+\end{enumerate}
+Se explica que de una misma matriz de observaciones se pueden extraer múltiples representaciones de la forma:
+\[ Y=GH^{t} \]
+pero para el caso del biplot de componentes principales se tiene una única representación. Con este se procede a la reducción de dimensionalidad, la cual tendrá una calidad medida según la varianza que acumulan las dos primeras componentes principales. Entonces de $Y$, de rango $r$, se llegaría a $Y_{(2)}$, de rango $2$:
+
+\[ Y=(U_{1},U_{2},...,U_{n})
+\begin{pmatrix}
+	\lambda_{1} & 0 & ...& 0\\
+	0 & \lambda_{2} & ... & 0\\
+	0& 0 & ...& \lambda_{r}
+\end{pmatrix} 
+\begin{pmatrix}
+	A_{1}^{t}\\
+	A_{2}^{t}\\
+	...\\
+	A_{m}^{t}
+\end{pmatrix}
+\]
+En este caso podemos ver que los elementos $U_{i}$ y $A_{j}$ son vectores que provienen de las matrices $U$ y $A$ respectivamente.
+
+
+\[ Y_{(2)}=(U_{1},U_{2})
+\begin{pmatrix}
+	\lambda_{1} & 0\\
+	0 & \lambda_{2}
+\end{pmatrix} 
+\begin{pmatrix}
+	A_{1}^{t}\\
+	A_{2}^{t}
+\end{pmatrix}
+\]
+\[ Y_{(2)}=
+\begin{pmatrix}
+	u_{11} & u_{21}\\
+	...	& ...\\
+	u_{1n}	& u_{2n}
+\end{pmatrix}
+\begin{pmatrix}
+	\lambda_{1} & 0\\
+	0 & \lambda_{2}
+\end{pmatrix} 
+\begin{pmatrix}
+	a_{11}& ...& a_{1m}\\
+	a_{21}&... & a_{2m}
+\end{pmatrix}
+\]
+\[ Y_{(2)}=U_{2}L_{2}A_{2}^{t} \]
+Ahora con la reducción de dimensionalidad $U_{i},A_{j}$ son dos vectores, extraídos de las anteriores matrices. Ideales para su representación en un eje de coordenadas cartesianas. Pero antes de ello se realiza una pequeña transformación que puede ser de tres formas:
+\begin{enumerate}
+	\item $G=U_{2}\sqrt{L_{2}}$ y $H=\sqrt{L_{2}}A_{2}^{t}$
+	\item $G=U_{2}$ y $H=L_{2}A_{2}^{t}$
+	\item $G=U_{2}L_{2}$ y $H=A_{2}^{t}$
+\end{enumerate}
+A $G$ se le conoce como el efecto de las filas de $Y$, o el de las observaciones y a $H$, como el efecto de las columnas de $Y$ o las variables. Por lo cual es más conveniente la segunda transformación ya que gráficamente quedarían como vectores las variables y su longitud indicaría la varianza. Se agrega a la comprensión de la gráfica que el desplazamiento en el eje x, depende de la influencia de la componente 1 y el del eje y de la componente 2. Las relaciones de paralelismo entre vectores indican similitud en las variables.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Mapas Auto-Organizados (SOM) y su Hibridación}
+\label{sec:som}
+\cite{DataMiningAlgorithmsInR}
+Los Kohonen Self-Organizing Feature Map (SOFM or SOM) son ténicas de visualización y aglomeración de datos basadas en redes neuronales. Como otros tipos de clustering basados en centroides, el objetivo que tiene es encontrar un conjunto de centroides y asignar cada observación a uno de estos. En la terminología de redes neuronales hay una neurona asociada a cada centroide.\\
+Los SOM, introducidos por Teuvo Kohonen en los años 80, son algoritmos de aprendizaje no supervisado que actúan como herramientas de clustering y visualización. A diferencia de otros métodos de agrupamiento, los SOM preservan la topología de los datos, lo que significa que observaciones cercanas en el espacio original pertenecerán al mismo clúster o a clústers vecinos en el mapa. Esta propiedad los hace especialmente útiles para visualizar datos multidimensionales en una estructura de baja dimensión, como una cuadrícula bidimensional.\\
+Propiedades clave de los SOM:
+\begin{enumerate}
+	\item Cuantización: Los prototipos (o centroides$m_{k}$) representan de manera óptima el espacio de datos, minimizando el error de cuantización.
+	\item Auto-organización: La estructura de vecindad entre los clústers asegura que la topología de los datos se preserve, facilitando la interpretación visual.
+\end{enumerate}
+%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Fundamentos Teóricos de los SOM}
+\label{subsec:som-fundamentos}
+
+%Los Mapas Auto-Organizados (SOM, por sus siglas en inglés), introducidos por \citet{kohonen2013essentials}, son redes neuronales competitivas que realizan un mapeo no lineal de datos de alta dimensión a una representación discreta de baja dimensión (generalmente 2D), preservando relaciones topológicas.
+\citet{kohonen2013essentials}
+Un SOM consta de una retícula de $M \times N$ neuronas, cada una asociada a un vector de peso $\mathbf{w}_{ij} \in \mathbb{R}^p$. Durante el entrenamiento, para cada observación $\mathbf{x}$ se identifica la \emph{neurona ganadora} (BMU, Best Matching Unit):
+
+\begin{equation}
+	\label{eq:bmu}
+	(i^*, j^*) = \arg\min_{(i,j)} \|\mathbf{x} - \mathbf{w}_{ij}\|
+\end{equation}
+
+Los vectores de peso se actualizan iterativamente mediante:
+
+\begin{equation}
+	\label{eq:som-update}
+	\mathbf{w}_{ij}^{(t+1)} = \mathbf{w}_{ij}^{(t)} + \alpha^{(t)} \cdot h^{(t)}((i,j), (i^*,j^*)) \cdot (\mathbf{x} - \mathbf{w}_{ij}^{(t)})
+\end{equation}
+donde $\alpha^{(t)}$ es la tasa de aprendizaje y $h^{(t)}$ es una función de vecindad que decrece con la distancia en la retícula y con las iteraciones.
+%%%%%%%%%%%%%%%%%%%%%%%
+\textbf{Algoritmo}\\
+Para datos numéricos pertenecientes a un subconjunto $X_{n\times p}$ de un espacio euclidiano ($\Re^{p}$) se considera:\\
+Estructura de la vecindad, la cual puede ser tipo cuerda de una dimensión o cuadrícula, dos dimensiones. 
+\[ K=(1,...,k) \]
+$h(t)$ función de vecindad definida en $K\times K$
+\begin{enumerate}
+	\item[-] $h$ es simétrica y $h_{kk}=1$ .
+	\item[-] $h_{kl}$ depende de la distancia de $k$ a $ l $ en la red, decrece cuando aumenta $d(k,l)$.
+\end{enumerate}
+La más clásica función de paso que se tiene es:
+\[ h_{kl}(t)=\begin{cases}
+	1 & d(k,l)<r\\
+	0 & otro
+\end{cases} \]
+Prestar atención que esta depende del tiempo, a partir del cual va actualizando parámetros como $r$.
+\[ h_{kl}(t)=\exp\{-\frac{d^{2}(k,l)}{2\sigma^{2}(t)}\} \]
+$\sigma^{2}(t)$ decrece con el tiempo reduciendo la intensidad y el alcance de las relaciones de vecindad.\\
+Se parte de generar aleatoriamente un prototipo $m_{k}\in\Re^{p}$.
+\[ m(0)=(m_{1}(0),...,m_{k}(0)) \]
+Versión estocástica:\\
+Se tiene en cuenta $t$ como el tiempo. Y se define:
+Best Matching Unit(mejor unidad de coincidencia) mediante la función:
+\[ c^{t}(x)=arg \min||x-m_{k}(t)||^{2}_{k\in\{1,...,K\}} \]
+se busca el prototipo más cercano a cada celda. Luego se procede a la actualización de los prototipos.
+\[ m_{k}(t+1)=m_{k}(t)+\epsilon(t)h_{kc^{t}(x)}(t)(x-m_{k}(t)) \]
+donde $\epsilon(t)$ es la razón de cecimiento, la cual puede ser constante, creciente o decreciente.\\
+\textbf{Propiedades de los mapas de Kohonen}: cuantificación y autoorganización.
+
+\subsection{Hibridación SOM-K-medias}
+\label{subsec:som-kmeans}
+
+La combinación de SOM seguido de K-medias, propuesta por \cite{vesanto2000clustering}, aprovecha las ventajas complementarias de ambos métodos:
+
+\begin{enumerate}
+	\item \textbf{Etapa 1 (SOM):} Entrenamiento de un mapa auto-organizado que proyecta los $n$ observaciones en $m$ neuronas ($m \ll n$), preservando relaciones topológicas.
+	\item \textbf{Etapa 2 (K-medias):} Agrupamiento de los $m$ vectores de peso de las neuronas en $K$ superclusters.
+	\item \textbf{Asignación final:} Cada observación hereda la etiqueta del supercluster correspondiente a su BMU.
+\end{enumerate}
+
+Esta aproximación ofrece tres ventajas clave para el análisis de datos municipales:
+\begin{enumerate}
+	\item Reducción computacional al operar sobre $m$ neuronas en lugar de $n$ observaciones.
+	\item Preservación de la estructura topológica de los datos.
+	\item Robustez ante ruido gracias a la fase de cuantización vectorial del SOM.
+\end{enumerate}
+
+En esta investigación se configuró una retícula SOM de $7 \times 7$ neuronas, seguida de K-medias con $K = 7$, según la recomendación de \cite{vesanto2000clustering} para datos de tamaño moderado.
+
+%\part{Validación y Análisis Temporal de Clusters}
+
+\section{Validación de Agrupamientos}
+\label{sec:validacion}
+
+La validación de clusteres es una herramienta usada para analizar la necesidad de realizar un análisis de cluster, y evaluar cuan buena fue la implementación del mismo. \\
+Para su realización, es necesario conocer primero que todo, el estadístico de hopkins; este nos da información acerca de la distribución espacial de la información. Este se calcula de la siguiente forma~\cite{hopkins}:
+\begin{enumerate}
+	\item Se extrae una muestra uniforme de $n$ observaciones $p_{1}, p_{2},...,p_{n}$ del conjunto de datos.
+	\item Para cada observación $p_{i}$ seleccionada, se busca la observación vecina más cercana $p_{j}$ y se calcula la distancia entre ambas $x_{i}=dist(x_{i},x_{j})$
+	\item Se simula un conjunto de datos de tamaño $n$ $\{q_{1},...,q_{n}\}$ con una distribución uniforme y la misma varianza de los datos originales
+	\item Para cada observación simulada , encontrar la observación vecina más cercana y calcular la distancia entre ambas $y_{i}=dist(q_{i},q_{j})$
+	\item Calcular el estadístico Hopkins (H) como la media de las distancias de vecinos más cercanos en el
+	set de datos simulados, dividida por la suma de las medias de las distancias vecinas más cercanas
+	del set de datos original y el simulado.
+\end{enumerate}
+\[ H=\frac{\sum_{i=1}^{n}y_{i}}{\sum_{i=1}^{n}x_{i}+\sum_{i=1}^{n}y_{i}} \]
+\[ H=\begin{cases}
+	regularly-spaced data & H\in [0,0.3]\\
+	random data & H\in [0.4,0.6]\\
+	clustered data & H\in [0.7,1]
+\end{cases} \]
+%[Hopkins, B. and Skellam, J.G., 1954. A new method for determining the type of distribution of plant individuals. Annals of Botany, 18(2), pp.213-227.]
+
+
+%[Cross, G. R., and A. K. Jain. (1982). Measurement of clustering tendency. Theory and Application of Digital Control. Pergamon, 1982. 315-320.]
+\cite{Cross}Luego de ser comprobada la existencia de alguna segmentación en los datos. Ya es recomendable continuar con los siguientes pasos. Uno de ellos es la realización de uno de estos tres tipos de validación: interna, de estabilidad y biológica. \cite{clValid.pdf}
+\subsubsection{Validación interna de clusteres}
+Para esta son seleccionada medidas que reflejan la compacidad, conectividad y la separación de las particiones de los clusteres. \\
+\textbf{Conectividad}\\
+Sea $N$ el total de observaciones y $M$ el número total de columnas (numéricas); $nn_{i(j)}$ el j-ésimo vecino más cercano de la observación $i$ y 
+\[ x_{i,nn_{i(j)}}=\begin{cases}
+	0 & \text{si $i$ y $j $ están en el mismo cluster}\\
+	\frac{1}{j} & \text{en otro caso}
+	
+\end{cases} \]
+Entonces para una particular partición de clusteres $C=\{C_{1},...,C_{K}\}$ de las $N$ observaciones en clusteres disjuntos, la conectividad se define como 
+\[ Conn(C)=\sum_{i=1}^{N}\sum_{j=1}^{L}x_{i,nn_{i(j)}} \]
+donde $L$ es el parámetro que indica el número de vecinos a usar. 
+\[ Conn(C)\in [0,\infty) \]
+menores valores indican mejor segmentación\\
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection{Índice de Silueta}
+\label{subsubsec:silhouette}
+
+El índice de silueta \cite{clValid.pdf} mide cuán bien se agrupa cada observación respecto a su propio cluster frente al cluster más cercano. Para una observación $\mathbf{x}_i$:
+
+%\begin{equation}
+%	\label{eq:silhouette-individual}
+%	s(i) = \frac{b(i) - a(i)}{\max\{a(i), b(i)\}}
+%\end{equation}
+%
+%donde $a(i)$ es la distancia promedio entre $\mathbf{x}_i$ y todas las demás observaciones en su mismo cluster, y $b(i)$ es la distancia promedio mínima entre $\mathbf{x}_i$ y las observaciones de cualquier otro cluster. El índice global es el promedio de $s(i)$ para todas las observaciones:
+%
+%\begin{equation}
+%	\label{eq:silhouette-global}
+%	S = \frac{1}{n} \sum_{i=1}^n s(i) \in [-1, 1]
+%\end{equation}
+%
+%Valores cercanos a 1 indican clusters bien definidos.
+
+%\textbf{Medida de silueta (Silhouette Width)}\\
+%Esta es la media del valor de silueta de cada observación.
+\[ S(i)=\frac{b_{i}/a_{i}}{max(b_{i},a_{i})} \]
+donde $a_{i}$ es la distancia media entre la observación $i$ y el resto de las observaciones en el mismo cluster; y $b_{i}$ es la distancia media de la observación $i$ con todas las observaciones en el cluster más cercano.
+\[ b_{i}=\min_{C_{k}\in C\setminus C(i)}\sum_{j\in C_{k}}\frac{dist(i,j)}{n(C_{k})} \]
+$c_{i}$ cluster que contiene la observación $i$; $dist(i,j)$ es la distancia y $n(C)$ es el cardinal del cluster $C$.
+\[ S=\frac{1}{N}\sum_{i=1}^{n}S(i) \]
+\[ S\in [-1,1] \]
+\[ S=\begin{cases}
+	\text{well-clustered observations}  & \text{valores cercanos a $1$}\\
+	\text{poorly clustered observations} & \text{valores cercanos a $-1$}
+\end{cases} \]
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Indice de Dunn}
+Es el radio de la menor distancia entre las observaciones que no están en el mismo cluster y la mayor distancia intra-cluster
+\[
+D(C)=\frac{\min_{C_{k},C_{l}\in C,C_{k}\neq C_{l}}\left(\min_{i\in C_{k},j\in C_{l}}dis(i,j))\right)}{\max_{C_{m}\in C}diam(C_{m})}
+\]
+donde $diam(C_{m})$ es la máxima distancia entre observacciones en el cluster $C_{m}$.
+\[ D(C)\in [0,\infty) \]
+mayores valores de $D(C)$ indican mejor segmentación.\\
+
+
+
+
+
+
+
+\subsubsection{Suma de Cuadrados Intra-Cluster (SSE)}
+\label{subsubsec:sse}
+
+También conocido como WCSS (Ecuación~\ref{eq:wcss}), el SSE es la métrica que el algoritmo K-medias minimiza directamente. Aunque decrece monótonamente con $K$, se utiliza en el \emph{método del codo} para determinar el número óptimo de clusters.
+
+\subsection{Métricas de Estabilidad}
+\label{subsec:metricas-estabilidad}
+
+Las métricas de estabilidad evalúan la robustez del \emph{clustering} ante pequeñas perturbaciones en los datos \citep{clValid.pdf}. Sean $\mathcal{C}^{(0)}$ el \emph{clustering} con todos los datos y $\mathcal{C}^{(l)}$ el \emph{clustering} con la columna $l$ removida.
+
+\subsubsection{Proporción Promedio de No Superposición (APN)}
+\label{subsubsec:apn}
+
+%\begin{equation}
+%	\label{eq:apn}
+%	\text{APN}(K) = \frac{1}{n \cdot p} \sum_{i=1}^n \sum_{l=1}^p \left(1 - \frac{|\mathcal{C}_i^{(0)} \cap \mathcal{C}_i^{(l)}|}{|\mathcal{C}_i^{(0)}|}\right)
+%\end{equation}
+Mide la media de las proporciones de las observaciones que no estan en el mismo cluster con las observaciones de todos los datos con una columna removida.
+\[ APN(K)=\frac{1}{MN}\sum_{i=1}^{N}\sum_{j=1}^{M}\left(1-\frac{n(C^{i,l}\bigcap C^{i,0})}{n(C^{i,0})}\right) \]
+Con $C^{i,0}$ el cluster que contiene la observación $i$ con todos los datos, $C^{i,l}$ representando al cluste que contiene la observación $i$ con la columna $l$ removida.
+$K$ conjunto de clusteres.
+\[ APN(K) \in [0,1]\]
+%Los valores cercanos a cero indican resultados de clasificación altamente consistentes.\\
+donde $\mathcal{C}_i^{(j)}$ denota el cluster que contiene a la observación $i$ en el \emph{clustering} $j$. APN $\in [0,1]$, con valores más bajos indicando mayor estabilidad.
+
+\subsubsection{Distancia Promedio (AD)}
+\label{subsubsec:ad}
+Mide las distancias medias entre observaciones en el mismo cluster con todos los datos 
+\[
+AD(K)=\frac{1}{MN}\sum_{i=1}^{N}\sum_{l=1}^{M}\frac{1}{n(C^{i,0})n(C^{i,l})}\left[\sum_{i\in C^{i,0},j\in C^{i,l}}dist(i,j)\right] 
+\]
+\[ AD\in [0,\infty] \]
+Los valores pequeños son los preferidos.\\
+%\begin{equation}
+%	\label{eq:ad}
+%	\text{AD}(K) = \frac{1}{n \cdot p} \sum_{i=1}^n \sum_{l=1}^p \frac{1}{|\mathcal{C}_i^{(0)}| \cdot |\mathcal{C}_i^{(l)}|} \sum_{\substack{j \in \mathcal{C}_i^{(0)} \\ k \in \mathcal{C}_i^{(l)}}} \|\mathbf{x}_j - \mathbf{x}_k\|
+%\end{equation}
+
+\subsubsection{Distancia Promedio entre Medias (ADM)}
+\label{subsubsec:adm}
+Computa las distancias medias entre los centros de los clusteres y sus observaciones en el mismo cluster; sobre los datos con una simple columna removida.
+
+%\begin{equation}
+%	\label{eq:adm}
+%	\text{ADM}(K) = \frac{1}{n \cdot p} \sum_{i=1}^n \sum_{l=1}^p \|\boldsymbol{\mu}_{\mathcal{C}_i^{(0)}} - \boldsymbol{\mu}_{\mathcal{C}_i^{(l)}}\|
+%\end{equation}
+\[
+ADM(K)=\frac{1}{MN}\sum_{i=1}^{N}\sum_{l=1}^{M}dist(\overline{x}_{C^{i,l}},\overline{x}_{C^{i,0}})
+\]
+donde $\overline{x}_{C^{i,0}}$ es la media de las observaciones en el cluster que contiene la observación $i$, con el clustering basandose en todos los datos; y $\overline{x}_{C^{i,l}}$ lo mismo pero sin la columna $l$. Esta medida solo usa la distancia euclidiana.
+\[ ADM\in[0,\infty) \]
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\subsubsection{Figura de Mérito (FOM)}
+\label{subsubsec:fom}
+Mide la varianza media intra cluster de las observaciones en la columna eliminada, donde el agrupamiento está basado en las restantes muestras no eliminadas. Este estima el error medio usando predicciones basadas en las medias de los clusteres. Para una columna particular $l$
+%\[ FOM(l,K)= \sqrt{\frac{1}{N}\sum_{k=1}^{K}\sum_{i\in C_{k}(l)}dist(x_{i,l},\overline{x}_{C_{k}(l)})} \]
+
+\begin{equation}
+	\label{eq:fom}
+	\text{FOM}(K) = \frac{1}{p \cdot \sqrt{n/(n-K)}} \sum_{l=1}^p \sqrt{\frac{1}{n} \sum_{k=1}^K \sum_{i \in \mathcal{C}_k^{(l)}} (x_{il} - \bar{x}_{\mathcal{C}_k^{(l)}, l})^2}
+\end{equation}
+donde $x_{i,l}$ es el valor de la i-esima observación en la columna $l$ del cluster $C_{k}(l)$ y $\overline{x}_{C_{k}(l)}$ es la media del cluster $C_{k}(l)$. 
+Este es multiplicado por un factor $\dfrac{N}{N-K}$, el resultado final es dividido por el total de todas las columnas.
+\[ FOM\in [0,\infty) \]
+
+
+
+\subsection{Determinación del Número Óptimo de Clusters}
+\label{subsec:numero-optimo}
+
+La elección del parámetro $K$ es crítica. El \emph{método del codo} analiza la curva de WCSS en función de $K$, seleccionando el punto donde la reducción marginal de WCSS deja de ser sustancial. 
+
+
+
+\section{Índice de Jaccard para Similitud entre Particiones}
+\label{subsec:jaccard}
+
+El índice de Jaccard cuantifica la similitud entre dos conjuntos. Adaptado para comparar la composición de clusters entre períodos, para dos clusters $\mathcal{C}_k^{(t)}$ y $\mathcal{C}_l^{(t+1)}$:
+
+\begin{equation}
+	\label{eq:jaccard-cluster}
+	J(\mathcal{C}_k^{(t)}, \mathcal{C}_l^{(t+1)}) = \frac{|\mathcal{C}_k^{(t)} \cap \mathcal{C}_l^{(t+1)}|}{|\mathcal{C}_k^{(t)} \cup \mathcal{C}_l^{(t+1)}|}
+\end{equation}
+
+Para comparar particiones completas, se puede calcular el índice de Jaccard promedio entre los pares de clusters más similares o utilizar la matriz de coincidencia.En \cite{gosgens2021systematic}\cite{neira2021alternativas}\cite{carmona2024algoritmos} se hace uso de este para evaluar la similitud.
+\\
+Con este índice se puede medir la similitud entre las observaciones de dos clasificaciones y también la similitud entre las variables destacadas entre clusteres similares.
+\section{Aplicaciones en Ciencias Sociales y Estudios Laborales}
+\label{sec:aplicaciones}
+
+\subsection{Uso de Clustering en Análisis de Mercados Laborales}
+\label{subsec:clustering-laboral}
+
+Las técnicas de \emph{clustering} han demostrado utilidad para identificar segmentos en mercados laborales. \citet{guerrero2024labour} aplicó algoritmos de agrupamiento para estudiar la segmentación del mercado laboral colombiano, identificando perfiles ocupacionales diferenciados. Estos estudios destacan la capacidad del \emph{clustering} para revelar heterogeneidades estructurales no evidentes en análisis agregados.
+
+\subsection{Experiencias en el Contexto Cubano}
+\label{subsec:experiencias-cuba}
+
+En Cuba, si bien los estudios laborales han predominado a nivel agregado, existen experiencias incipientes con técnicas multivariadas. \citet{torres2023uso} empleó K-medias para clasificar estilos de vida en población cubana, mientras que \citet{suarez2009herramientas} revisó herramientas de minería de datos aplicables en el contexto nacional. Estos trabajos, aunque no específicos a datos laborales municipales, validan la aplicabilidad de estas metodologías a realidades cubanas y justifican su extensión al análisis de la fuerza laboral.
+
+La Encuesta Nacional de Ocupación (ENO) proporciona datos multivariados, espaciales (168 municipios) y longitudinales (2016-2024) que constituyen un escenario ideal para la aplicación y validación de metodologías avanzadas de \emph{clustering}.
+
+\section{Síntesis e Identificación de la Brecha Metodológica}
+\label{sec:sintesis-brecha}
+
+La revisión realizada permite sintetizar el estado actual del arte en tres dimensiones:
+
+\begin{enumerate}
+	\item \textbf{Algoritmos de clustering:} Se dispone de múltiples enfoques (K-medias, PCA-K-medias, SOM-K-medias) con ventajas complementarias, pero sin criterios universales para seleccionar el más adecuado en un contexto dado.
+	
+	\item \textbf{Validación:} Existe un conjunto robusto de métricas (Silueta, APN, AD, ADM, FOM, SSE) que evalúan diferentes aspectos de la calidad de los agrupamientos, pero su aplicación suele ser fragmentaria o basada en una única métrica.
+	
+	\item \textbf{Análisis temporal:} Se reconoce el problema de la comparabilidad temporal y se disponen de medidas como el índice de Jaccard, pero faltan estrategias sistemáticas para la homologación y rastreo de perfiles conceptuales a lo largo del tiempo.
+\end{enumerate}
+
+\textbf{Brecha identificada:} No existe un marco metodológico integrado que combine sistemáticamente (i) comparación multicriterio de algoritmos mediante protocolo de consenso, (ii) validación exhaustiva con métricas complementarias, y (iii) estrategia explícita de homologación temporal para el análisis longitudinal de perfiles.
+
+Esta tesis propone, desarrolla y valida dicho marco integrado, aplicándolo al caso de estudio de la fuerza laboral cubana a nivel municipal. El capítulo siguiente detalla la implementación metodológica de este marco propuesto.

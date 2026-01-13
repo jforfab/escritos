@@ -1,0 +1,83 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Resumen}{\es@scroman {ii}}{chapter*.1}%
+\contentsline {chapter}{\numberline {1}Introducción}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Contexto y Motivación Aplicada}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Objetivos}{3}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Objetivo general}{3}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Objetivos específicos}{3}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Justificación, Innovación y Aportes}{4}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Alcances y limitaciones}{5}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Estructura de la Tesis}{6}{section.1.5}%
+\contentsline {chapter}{\numberline {2}Fundamentos Teórico-Metodológicos}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introducción}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}El Problema de Clustering Particional como Optimización}{7}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Medidas de distancia}{8}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Formulación Matemática del Algoritmo K-medias}{9}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Limitaciones y Consideraciones Prácticas}{10}{subsection.2.2.3}%
+\contentsline {section}{\numberline {2.3}Variante Híbrida: PCA-K-medias}{10}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Detalles teóricos del PCA}{11}{subsection.2.3.1}%
+\contentsline {section}{\numberline {2.4}Mapas Auto-Organizados (SOM) y su Hibridación}{17}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Fundamentos Teóricos de los SOM}{18}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Hibridación SOM-K-medias}{19}{subsection.2.4.2}%
+\contentsline {section}{\numberline {2.5}Validación de Agrupamientos}{20}{section.2.5}%
+\contentsline {subsubsection}{Validación interna de clusteres}{21}{Item.44}%
+\contentsline {subsubsection}{Índice de Silueta}{21}{Item.44}%
+\contentsline {subsubsection}{Indice de Dunn}{22}{Item.44}%
+\contentsline {subsubsection}{Suma de Cuadrados Intra-Cluster (SSE)}{22}{Item.44}%
+\contentsline {subsection}{\numberline {2.5.1}Métricas de Estabilidad}{22}{subsection.2.5.1}%
+\contentsline {subsubsection}{Proporción Promedio de No Superposición (APN)}{22}{subsection.2.5.1}%
+\contentsline {subsubsection}{Distancia Promedio (AD)}{23}{subsection.2.5.1}%
+\contentsline {subsubsection}{Distancia Promedio entre Medias (ADM)}{23}{subsection.2.5.1}%
+\contentsline {subsubsection}{Figura de Mérito (FOM)}{23}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Determinación del Número Óptimo de Clusters}{24}{subsection.2.5.2}%
+\contentsline {section}{\numberline {2.6}Índice de Jaccard para Similitud entre Particiones}{24}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Aplicaciones en Ciencias Sociales y Estudios Laborales}{24}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1}Uso de Clustering en Análisis de Mercados Laborales}{24}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2}Experiencias en el Contexto Cubano}{25}{subsection.2.7.2}%
+\contentsline {section}{\numberline {2.8}Síntesis e Identificación de la Brecha Metodológica}{25}{section.2.8}%
+\contentsline {chapter}{\numberline {3}Metodología}{26}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Enfoque general de la investigación}{26}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Diseño metodológico}{26}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Materiales}{27}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Limpieza y agregación de los datos}{29}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Selección de variables estructurales}{30}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Estandarización}{30}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}Algoritmos de clustering evaluados}{30}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}K-means simple}{30}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}PCA + K-means}{31}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}SOM + K-means}{31}{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}Determinación del número de clusters}{31}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Validación interna multicriterio}{31}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Métricas de validación}{31}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Criterio de consenso multicriterio}{32}{subsection.3.6.2}%
+\contentsline {section}{\numberline {3.7}Estrategia de homologación temporal}{33}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Consideraciones finales del capítulo}{34}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Resultados}{35}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Resultados derivados de la aplicación del marco metodológico}{35}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Resultados de la validación y selección del método de clustering}{35}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Resultados del agrupamiento multivariado para el año 2016}{37}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Configuración general de los clusters}{37}{subsection.4.2.2}%
+\contentsline {section}{\numberline {4.3}Análisis temporal de los perfiles municipales}{37}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Síntesis operativa de los resultados}{38}{section.4.4}%
+\contentsline {chapter}{\numberline {5}Discusión}{39}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Desempeño y robustez del marco metodológico propuesto}{39}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Selección algorítmica mediante consenso multicriterio}{39}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Aporte de la estrategia de homologación temporal}{40}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}Interpretación de los perfiles laborales municipales y su dinámica}{40}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Perfiles estructurales y heterogeneidad territorial}{40}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Dinámica temporal: persistencia estructural y cambio limitado}{41}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}Limitaciones, implicaciones y proyecciones}{41}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Limitaciones del estudio}{41}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Implicaciones para la política pública y la investigación}{42}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Líneas futuras de investigación}{42}{subsection.5.3.3}%
+\contentsline {chapter}{\numberline {6}Conclusiones}{44}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Conclusiones metodológicas}{44}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Conclusiones sustantivas sobre la fuerza laboral cubana}{45}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Aportes principales de la investigación}{45}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Reflexión final}{46}{section.6.4}%
+\contentsline {chapter}{Anexos-A}{49}{appendix*.6}%
+\contentsline {section}{\numberline {.1}Códigos R}{49}{section.Alph0.1}%
+\contentsline {chapter}{Anexos-B}{52}{appendix*.7}%
+\contentsline {section}{\numberline {.2}Imágenes}{52}{section.Alph0.2}%
+\contentsline {chapter}{Anexos-C}{63}{appendix*.26}%
+\contentsline {section}{\numberline {.3}Variables distintivas por clúster y año}{63}{section.Alph0.3}%

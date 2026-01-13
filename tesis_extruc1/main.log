@@ -1,0 +1,2220 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2024.4.3)  12 JAN 2026 21:08
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./main.tex
+(main.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+(C:\Program Files\MiKTeX\tex/latex/base\book.cls
+Document Class: book 2023/05/17 v1.4n Standard LaTeX document class
+(C:\Program Files\MiKTeX\tex/latex/base\bk12.clo
+File: bk12.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count187
+\c@chapter=\count188
+\c@section=\count189
+\c@subsection=\count190
+\c@subsubsection=\count191
+\c@paragraph=\count192
+\c@subparagraph=\count193
+\c@figure=\count194
+\c@table=\count195
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+) (config/paquetes.tex
+(C:\Program Files\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2024/01/07 v24.1 The Babel package
+\babel@savecnt=\count196
+\U@D=\dimen141
+\l@unhyphenated=\language79
+
+(C:\Program Files\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count197
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Program Files\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Program Files\MiKTeX\tex/latex/babel-spanish\spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks17
+\es@quotdepth=\count198
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making . an active character on input line 675.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+))
+(C:\Program Files\MiKTeX\tex/generic/babel/locale/es\babel-spanish.tex
+Package babel Info: Importing font and identification data for spanish
+(babel)             from babel-es.ini. Reported on input line 11.
+)
+(C:\Program Files\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks18
+\inpenc@posthook=\toks19
+)
+(C:\Program Files\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(C:\Program Files\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks20
+)
+(C:\Program Files\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(C:\Program Files\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(C:\Program Files\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen142
+\Gin@req@width=\dimen143
+)
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2023/05/13 v2.17o AMS math features
+\@mathmargin=\skip50
+
+For additional information on amsmath, use the `?' option.
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks21
+\ex@=\dimen144
+))
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen145
+)
+(C:\Program Files\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count199
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count266
+\leftroot@=\count267
+LaTeX Info: Redefining \overline on input line 399.
+LaTeX Info: Redefining \colon on input line 410.
+\classnum@=\count268
+\DOTSCASE@=\count269
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box51
+\strutbox@=\box52
+LaTeX Info: Redefining \big on input line 722.
+LaTeX Info: Redefining \Big on input line 723.
+LaTeX Info: Redefining \bigg on input line 724.
+LaTeX Info: Redefining \Bigg on input line 725.
+\big@size=\dimen146
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count270
+LaTeX Info: Redefining \bmod on input line 905.
+LaTeX Info: Redefining \pmod on input line 910.
+LaTeX Info: Redefining \smash on input line 940.
+LaTeX Info: Redefining \relbar on input line 970.
+LaTeX Info: Redefining \Relbar on input line 971.
+\c@MaxMatrixCols=\count271
+\dotsspace@=\muskip16
+\c@parentequation=\count272
+\dspbrk@lvl=\count273
+\tag@help=\toks22
+\row@=\count274
+\column@=\count275
+\maxfields@=\count276
+\andhelp@=\toks23
+\eqnshift@=\dimen147
+\alignsep@=\dimen148
+\tagshift@=\dimen149
+\tagwidth@=\dimen150
+\totwidth@=\dimen151
+\lineht@=\dimen152
+\@envbody=\toks24
+\multlinegap=\skip51
+\multlinetaggap=\skip52
+\mathdisplay@stack=\toks25
+LaTeX Info: Redefining \[ on input line 2953.
+LaTeX Info: Redefining \] on input line 2954.
+)
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Program Files\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen153
+\lightrulewidth=\dimen154
+\cmidrulewidth=\dimen155
+\belowrulesep=\dimen156
+\belowbottomsep=\dimen157
+\aboverulesep=\dimen158
+\abovetopsep=\dimen159
+\cmidrulesep=\dimen160
+\cmidrulekern=\dimen161
+\defaultaddspace=\dimen162
+\@cmidla=\count277
+\@cmidlb=\count278
+\@aboverulesep=\dimen163
+\@belowrulesep=\dimen164
+\@thisruleclass=\count279
+\@lastruleclass=\count280
+\@thisrulewidth=\dimen165
+)
+(C:\Program Files\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2021/03/15 v2.8 Span multiple rows of a table
+\multirow@colwidth=\skip53
+\multirow@cntb=\count281
+\multirow@dima=\skip54
+\bigstrutjot=\dimen166
+)
+(C:\Program Files\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2023-11-01 v4.19 Multi-page Table package (DPC)
+\LTleft=\skip55
+\LTright=\skip56
+\LTpre=\skip57
+\LTpost=\skip58
+\LTchunksize=\count282
+\LTcapwidth=\dimen167
+\LT@head=\box53
+\LT@firsthead=\box54
+\LT@foot=\box55
+\LT@lastfoot=\box56
+\LT@gbox=\box57
+\LT@cols=\count283
+\LT@rows=\count284
+\c@LT@tables=\count285
+\c@LT@chunks=\count286
+\LT@p@ftn=\toks26
+)
+(C:\Program Files\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Program Files\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen168
+\captionmargin=\dimen169
+\caption@leftmargin=\dimen170
+\caption@rightmargin=\dimen171
+\caption@width=\dimen172
+\caption@indent=\dimen173
+\caption@parindent=\dimen174
+\caption@hangindent=\dimen175
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count287
+\c@continuedfloat=\count288
+Package caption Info: longtable package is loaded.
+
+(C:\Program Files\MiKTeX\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+))
+(C:\Program Files\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count289
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count290
+)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2023-11-26 v7.01g Hypertext links for LaTeX
+
+(C:\Program Files\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+)
+(C:\Program Files\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Program Files\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+(C:\Program Files\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/letltxmacro\letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+(C:\Program Files\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(C:\Program Files\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Program Files\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Program Files\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count291
+)
+(C:\Program Files\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count292
+)
+\@linkdim=\dimen176
+\Hy@linkcounter=\count293
+\Hy@pagecounter=\count294
+
+(C:\Program Files\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2023-11-26 v7.01g Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(C:\Program Files\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count295
+
+(C:\Program Files\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2023-11-26 v7.01g Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4181.
+Package hyperref Info: Link nesting OFF on input line 4186.
+Package hyperref Info: Hyper index ON on input line 4189.
+Package hyperref Info: Plain pages OFF on input line 4196.
+Package hyperref Info: Backreferencing OFF on input line 4201.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4448.
+\c@Hy@tempcnt=\count296
+
+(C:\Program Files\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4786.
+\XeTeXLinkMargin=\dimen177
+
+(C:\Program Files\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Program Files\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count297
+\Field@Width=\dimen178
+\Fld@charsize=\dimen179
+Package hyperref Info: Hyper figures OFF on input line 6065.
+Package hyperref Info: Link nesting OFF on input line 6070.
+Package hyperref Info: Hyper index ON on input line 6073.
+Package hyperref Info: backreferencing OFF on input line 6080.
+Package hyperref Info: Link coloring OFF on input line 6085.
+Package hyperref Info: Link coloring with OCG OFF on input line 6090.
+Package hyperref Info: PDF/A mode OFF on input line 6095.
+
+(C:\Program Files\MiKTeX\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count298
+\c@Item=\count299
+\c@Hfootnote=\count300
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(C:\Program Files\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2023-11-26 v7.01g Hyperref driver for pdfTeX
+
+(C:\Program Files\MiKTeX\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count301
+\c@bookmark@seq@number=\count302
+
+(C:\Program Files\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2022-07-10 v1.10 Rerun checks for auxiliary files (HO)
+
+(C:\Program Files\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+85.
+)
+\Hy@SectionHShift=\skip59
+)
+(C:\Program Files\MiKTeX\tex/latex/setspace\setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(C:\Program Files\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count303
+\Gm@cntv=\count304
+\c@Gm@tempcnt=\count305
+\Gm@bindingoffset=\dimen180
+\Gm@wd@mp=\dimen181
+\Gm@odd@mp=\dimen182
+\Gm@even@mp=\dimen183
+\Gm@layoutwidth=\dimen184
+\Gm@layoutheight=\dimen185
+\Gm@layouthoffset=\dimen186
+\Gm@layoutvoffset=\dimen187
+\Gm@dimlist=\toks27
+
+(C:\Program Files\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Program Files\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2024/07/23 v4.3.1 Extensive control of page headers and foote
+rs
+\f@nch@headwidth=\skip60
+\f@nch@O@elh=\skip61
+\f@nch@O@erh=\skip62
+\f@nch@O@olh=\skip63
+\f@nch@O@orh=\skip64
+\f@nch@O@elf=\skip65
+\f@nch@O@erf=\skip66
+\f@nch@O@olf=\skip67
+\f@nch@O@orf=\skip68
+)
+(C:\Program Files\MiKTeX\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box58
+\beforetitleunit=\skip69
+\aftertitleunit=\skip70
+\ttl@plus=\dimen188
+\ttl@minus=\dimen189
+\ttl@toksa=\toks28
+\titlewidth=\dimen190
+\titlewidthlast=\dimen191
+\titlewidthfirst=\dimen192
+)
+(C:\Program Files\MiKTeX\tex/latex/lipsum\lipsum.sty
+(C:\Program Files\MiKTeX\tex/latex/l3packages/l3keys2e\l3keys2e.sty
+(C:\Program Files\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2024-01-04 L3 programming layer (loader) 
+
+(C:\Program Files\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count306
+\l__pdf_internal_box=\box59
+))
+Package: l3keys2e 2023-10-10 LaTeX2e option processing using LaTeX3 keys
+)
+Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
+\g__lipsum_par_int=\count307
+\l__lipsum_a_int=\count308
+\l__lipsum_b_int=\count309
+
+(C:\Program Files\MiKTeX\tex/latex/lipsum\lipsum.ltd.tex))
+(C:\Program Files\MiKTeX\tex/latex/pdfpages\pdfpages.sty
+Package: pdfpages 2025/03/12 v0.6f Insert pages of external PDF documents (AM)
+
+(C:\Program Files\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2022/04/13 v1.1d Standard LaTeX ifthen package (DPC)
+)
+(C:\Program Files\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2023/07/08 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count310
+\calc@Bcount=\count311
+\calc@Adimen=\dimen193
+\calc@Bdimen=\dimen194
+\calc@Askip=\skip71
+\calc@Bskip=\skip72
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count312
+\calc@Cskip=\skip73
+)
+(C:\Program Files\MiKTeX\tex/latex/eso-pic\eso-pic.sty
+Package: eso-pic 2023/05/03 v3.0c eso-pic (RN)
+\ESO@tempdima=\dimen195
+\ESO@tempdimb=\dimen196
+
+(C:\Program Files\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1350.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1354.
+Package xcolor Info: Model `RGB' extended on input line 1366.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1368.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1372.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
+))
+\AM@pagewidth=\dimen197
+\AM@pageheight=\dimen198
+\AM@fboxrule=\dimen199
+
+(C:\Program Files\MiKTeX\tex/latex/pdfpages\pppdftex.def
+File: pppdftex.def 2025/03/12 v0.6f Pdfpages driver for pdfTeX (AM)
+)
+\pdfpages@includegraphics@status=\count313
+\AM@pagebox=\box60
+\AM@global@opts=\toks29
+\AM@pagecnt=\count314
+\AM@toc@title=\toks30
+\AM@lof@heading=\toks31
+\c@AM@survey=\count315
+\AM@templatesizebox=\box61
+)
+(C:\Program Files\MiKTeX\tex/latex/bbold\bbold.sty
+Package: bbold 1994/04/06 Bbold symbol package
+LaTeX Font Info:    Redeclaring math alphabet \mathbb on input line 42.
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\listings.sty
+\lst@mode=\count316
+\lst@gtempboxa=\box62
+\lst@token=\toks32
+\lst@length=\count317
+\lst@currlwidth=\dimen256
+\lst@column=\count318
+\lst@pos=\count319
+\lst@lostspace=\dimen257
+\lst@width=\dimen258
+\lst@newlines=\count320
+\lst@lineno=\count321
+\lst@maxwidth=\dimen259
+
+(C:\Program Files\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2023/02/27 1.9 (Carsten Heinz)
+\c@lstnumber=\count322
+\lst@skipnumbers=\count323
+\lst@framebox=\box63
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2023/02/27 1.9 listings configuration
+))
+Package: listings 2023/02/27 1.9 (Carsten Heinz)
+
+(C:\Program Files\MiKTeX\tex/latex/imakeidx\imakeidx.sty
+Package: imakeidx 2016/10/15 v1.3e Package for typesetting indices in a synchro
+nous mode
+
+(C:\Program Files\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(C:\Program Files\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Program Files\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks33
+\XKV@tempa@toks=\toks34
+)
+\XKV@depth=\count324
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+)
+(C:\Program Files\MiKTeX\tex/generic/iftex\ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+)
+(C:\Program Files\MiKTeX\tex/latex/tools\multicol.sty
+Package: multicol 2023/03/30 v1.9f multicolumn formatting (FMi)
+\c@tracingmulticols=\count325
+\mult@box=\box64
+\multicol@leftmargin=\dimen260
+\c@unbalance=\count326
+\c@collectmore=\count327
+\doublecol@number=\count328
+\multicoltolerance=\count329
+\multicolpretolerance=\count330
+\full@width=\dimen261
+\page@free=\dimen262
+\premulticols=\dimen263
+\postmulticols=\dimen264
+\multicolsep=\skip74
+\multicolbaselineskip=\skip75
+\partial@page=\box65
+\last@line=\box66
+\mc@boxedresult=\box67
+\maxbalancingoverflow=\dimen265
+\mult@rightbox=\box68
+\mult@grightbox=\box69
+\mult@firstbox=\box70
+\mult@gfirstbox=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\@tempa=\box99
+\@tempa=\box100
+\@tempa=\box101
+\@tempa=\box102
+\@tempa=\box103
+\@tempa=\box104
+\@tempa=\box105
+\@tempa=\box106
+\@tempa=\box107
+\c@minrows=\count331
+\c@columnbadness=\count332
+\c@finalcolumnbadness=\count333
+\last@try=\dimen266
+\multicolovershoot=\dimen267
+\multicolundershoot=\dimen268
+\mult@nat@firstbox=\box108
+\colbreak@box=\box109
+\mc@col@check@num=\count334
+))
+(C:\Program Files\MiKTeX\tex/latex/wasysym\wasysym.sty
+Package: wasysym 2020/01/19 v2.4 Wasy-2 symbol support package
+\symwasy=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `wasy' in version `bold'
+(Font)                  U/wasy/m/n --> U/wasy/b/n on input line 93.
+)
+(C:\Program Files\MiKTeX\tex/latex/natbib\natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip76
+\bibsep=\skip77
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count335
+))
+(C:\Program Files\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/07/08 v2.11c `tabularx' package (DPC)
+
+(C:\Program Files\MiKTeX\tex/latex/tools\array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen269
+\ar@mcellbox=\box110
+\extrarowheight=\dimen270
+\NC@list=\toks35
+\extratabsurround=\skip78
+\backup@length=\skip79
+\ar@cellbox=\box111
+)
+\TX@col@width=\dimen271
+\TX@old@table=\dimen272
+\TX@old@col=\dimen273
+\TX@target=\dimen274
+\TX@delta=\dimen275
+\TX@cols=\count336
+\TX@ftn=\toks36
+) (config/comandos.tex)
+(config/configuracion.tex) (config/estilos.tex) (main.aux
+LaTeX Info: Redefining \. on input line 11.
+LaTeX Info: Redefining \% on input line 11.
+)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 11.
+LaTeX Font Info:    ... okay on input line 11.
+LaTeX Info: Redefining \. on input line 11.
+LaTeX Info: Redefining \% on input line 11.
+
+(C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count337
+\scratchdimen=\dimen276
+\scratchbox=\box112
+\nofMPsegments=\count338
+\nofMParguments=\count339
+\everyMPshowfont=\toks37
+\MPscratchCnt=\count340
+\MPscratchDim=\dimen277
+\MPnumerator=\count341
+\makeMPintoPDFobject=\count342
+\everyMPtoPDFconversion=\toks38
+) (C:\Program Files\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Program Files\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring OFF on input line 11.
+ (main.out)
+(main.out)
+\@outlinefile=\write3
+\openout3 = `main.out'.
+
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(85.35826pt, 441.01773pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=441.01773pt
+* \textheight=702.78308pt
+* \oddsidemargin=13.08827pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-63.69102pt
+* \headheight=42.67912pt
+* \headsep=19.8738pt
+* \topskip=12.0pt
+* \footskip=42.67912pt
+* \marginparwidth=98.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+(C:\Program Files\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(C:\Program Files\MiKTeX\tex/latex/pdflscape\pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+\c@lstlisting=\count343
+ (portada.tex)
+LaTeX Font Info:    Trying to load font information for U+msa on input line 15.
+
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 15.
+
+
+(C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Trying to load font information for U+wasy on input line 15
+.
+
+(C:\Program Files\MiKTeX\tex/latex/wasysym\uwasy.fd
+File: uwasy.fd 2020/01/19 v2.4 Wasy-2 symbol font definitions
+) [1
+
+
+
+{C:/Users/milae/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] (abstract.te
+x [2
+
+]) (dedicatoria.tex) (agradecimientos.tex) [3] (main.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [4
+
+]
+LaTeX Info: Redefining \. on input line 76.
+LaTeX Info: Redefining \% on input line 76.
+ [5])
+\tf@toc=\write4
+\openout4 = `main.toc'.
+
+LaTeX Info: Redefining \. on input line 22.
+LaTeX Info: Redefining \% on input line 22.
+ [6] (main.lof
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [7
+
+])
+\tf@lof=\write5
+\openout5 = `main.lof'.
+
+LaTeX Info: Redefining \. on input line 23.
+LaTeX Info: Redefining \% on input line 23.
+ [8] (main.lot
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+)
+\tf@lot=\write6
+\openout6 = `main.lot'.
+
+[9
+
+]
+LaTeX Info: Redefining \. on input line 26.
+LaTeX Info: Redefining \% on input line 26.
+ [10
+
+] (capitulos/introduccion.tex
+Cap\'{\i }tulo 1.
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--11
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 12--13
+
+ []
+
+[1
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 17--18
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 19--20
+
+ []
+
+LaTeX Info: Redefining \. on input line 22.
+LaTeX Info: Redefining \% on input line 22.
+[2]
+Overfull \hbox (4.9203pt too wide) in paragraph at lines 31--32
+[]\T1/cmr/m/n/12 Aplicando el mar-co me-to-do-ló-gi-co óp-ti-mo, ¾qué per-fi-le
+s ocupacionales-demográficos
+ []
+
+LaTeX Info: Redefining \. on input line 41.
+LaTeX Info: Redefining \% on input line 41.
+[3]
+Underfull \hbox (badness 10000) in paragraph at lines 45--46
+
+ []
+
+LaTeX Info: Redefining \. on input line 62.
+LaTeX Info: Redefining \% on input line 62.
+[4]
+LaTeX Info: Redefining \. on input line 87.
+LaTeX Info: Redefining \% on input line 87.
+ [5]) (capitulos/marco-teorico.tex
+LaTeX Info: Redefining \. on input line 4.
+LaTeX Info: Redefining \% on input line 4.
+ [6]
+Cap\'{\i }tulo 2.
+LaTeX Font Info:    Trying to load font information for U+bbold on input line 1
+7.
+(C:\Program Files\MiKTeX\tex/latex/bbold\ubbold.fd)
+
+LaTeX Font Warning: Font shape `U/wasy/b/n' in size <8> not available
+(Font)              Font shape `U/wasy/m/n' tried instead on input line 23.
+
+
+LaTeX Font Warning: Font shape `U/wasy/b/n' in size <6> not available
+(Font)              Font shape `U/wasy/m/n' tried instead on input line 23.
+
+[7
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 29--30
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 32--34
+
+ []
+
+LaTeX Info: Redefining \. on input line 47.
+LaTeX Info: Redefining \% on input line 47.
+[8]
+Underfull \hbox (badness 10000) in paragraph at lines 65--67
+
+ []
+
+LaTeX Info: Redefining \. on input line 86.
+LaTeX Info: Redefining \% on input line 86.
+[9]
+Underfull \hbox (badness 10000) in paragraph at lines 115--116
+
+ []
+
+LaTeX Info: Redefining \. on input line 117.
+LaTeX Info: Redefining \% on input line 117.
+[10]
+
+Package natbib Warning: Citation `Jolliffe2016.pdf' on page 11 undefined on inp
+ut line 142.
+
+
+Underfull \vbox (badness 1867) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 151.
+LaTeX Info: Redefining \% on input line 151.
+ [11]
+Overfull \hbox (38.32512pt too wide) detected at line 191
+[][][]\OML/cmm/m/it/12 S \OT1/cmr/m/n/12 = [] []
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 191.
+LaTeX Info: Redefining \% on input line 191.
+ [12]
+Overfull \hbox (0.78787pt too wide) detected at line 228
+[][][]\OT1/cmr/m/n/12 = [] \OMS/cmsy/m/n/12 ^^A [] \OT1/cmr/m/n/12 = []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 231--235
+
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 240.
+LaTeX Info: Redefining \% on input line 240.
+ [13]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 261.
+LaTeX Info: Redefining \% on input line 261.
+ [14]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 276.
+LaTeX Info: Redefining \% on input line 276.
+ [15]
+LaTeX Info: Redefining \. on input line 312.
+LaTeX Info: Redefining \% on input line 312.
+
+[16]
+LaTeX Info: Redefining \. on input line 358.
+LaTeX Info: Redefining \% on input line 358.
+ [17]
+LaTeX Info: Redefining \. on input line 396.
+LaTeX Info: Redefining \% on input line 396.
+ [18]
+LaTeX Info: Redefining \. on input line 426.
+LaTeX Info: Redefining \% on input line 426.
+ [19]
+LaTeX Info: Redefining \. on input line 462.
+LaTeX Info: Redefining \% on input line 462.
+ [20]
+Underfull \hbox (badness 10000) in paragraph at lines 470--473
+
+ []
+
+LaTeX Info: Redefining \. on input line 500.
+LaTeX Info: Redefining \% on input line 500.
+[21]
+Underfull \hbox (badness 10000) in paragraph at lines 512--514
+
+ []
+
+LaTeX Info: Redefining \. on input line 546.
+LaTeX Info: Redefining \% on input line 546.
+[22]
+Underfull \hbox (badness 10000) in paragraph at lines 552--558
+
+ []
+
+LaTeX Info: Redefining \. on input line 585.
+LaTeX Info: Redefining \% on input line 585.
+[23]
+Underfull \vbox (badness 1377) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 621.
+LaTeX Info: Redefining \% on input line 621.
+ [24])
+(capitulos/metodologia.tex
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [25]
+Cap\'{\i }tulo 3.
+
+Overfull \hbox (35.01227pt too wide) in paragraph at lines 16--17
+[]\T1/cmr/m/n/12 El di-se-ño me-to-do-ló-gi-co es \T1/cmr/bx/n/12 no ex-pe-ri-m
+en-tal\T1/cmr/m/n/12 , \T1/cmr/bx/n/12 lon-gi-tu-di-nal \T1/cmr/m/n/12 y \T1/cm
+r/bx/n/12 exploratorio--descriptivo\T1/cmr/m/n/12 .
+ []
+
+[26
+
+]
+LaTeX Info: Redefining \. on input line 37.
+LaTeX Info: Redefining \% on input line 37.
+ [27]
+LaTeX Info: Redefining \. on input line 54.
+LaTeX Info: Redefining \% on input line 54.
+ [28]
+LaTeX Font Info:    Trying to load font information for T1+cmtt on input line 6
+8.
+ (C:\Program Files\MiKTeX\tex/latex/base\t1cmtt.fd
+File: t1cmtt.fd 2023/04/13 v2.5m Standard LaTeX font definitions
+)
+LaTeX Info: Redefining \. on input line 84.
+LaTeX Info: Redefining \% on input line 84.
+ [29]
+LaTeX Info: Redefining \. on input line 107.
+LaTeX Info: Redefining \% on input line 107.
+ [30]
+
+LaTeX Warning: Reference `fig:tabla_multicliterio' on page 31 undefined on inpu
+t line 122.
+
+
+LaTeX Warning: Reference `fig:tabla_multicliterio' on page 31 undefined on inpu
+t line 137.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 136--139
+
+ []
+
+LaTeX Info: Redefining \. on input line 139.
+LaTeX Info: Redefining \% on input line 139.
+[31]
+LaTeX Info: Redefining \. on input line 155.
+LaTeX Info: Redefining \% on input line 155.
+ [32]
+
+LaTeX Warning: Reference `tab:variables_interes' on page 33 undefined on input 
+line 171.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--174
+
+ []
+
+) (capitulos/resultados.tex
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [33]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [34]
+Cap\'{\i }tulo 4.
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--18
+
+ []
+
+[35
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 25--28
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 37--38
+
+ []
+
+LaTeX Info: Redefining \. on input line 38.
+LaTeX Info: Redefining \% on input line 38.
+[36]
+LaTeX Info: Redefining \. on input line 57.
+LaTeX Info: Redefining \% on input line 57.
+ [37]) (capitulos/discusion.tex
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [38]
+Cap\'{\i }tulo 5.
+[39
+
+]
+LaTeX Info: Redefining \. on input line 27.
+LaTeX Info: Redefining \% on input line 27.
+ [40]
+LaTeX Info: Redefining \. on input line 42.
+LaTeX Info: Redefining \% on input line 42.
+ [41]
+LaTeX Info: Redefining \. on input line 59.
+LaTeX Info: Redefining \% on input line 59.
+ [42]) (capitulos/conclusiones.tex
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [43]
+Cap\'{\i }tulo 6.
+[44
+
+])
+LaTeX Info: Redefining \. on input line 33.
+LaTeX Info: Redefining \% on input line 33.
+ [45]
+LaTeX Info: Redefining \. on input line 35.
+LaTeX Info: Redefining \% on input line 35.
+ [46] (main.bbl [47
+
+
+]) (anexos/anexo-A.tex
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [48]
+(C:\Program Files\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2023/02/27 1.9 listings language file
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\lstlang2.sty
+File: lstlang2.sty 2023/02/27 1.9 listings language file
+)
+(C:\Program Files\MiKTeX\tex/latex/listings\lstlang3.sty
+File: lstlang3.sty 2023/02/27 1.9 listings language file
+)
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 4.
+LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <10.95> not available
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 5.
+ [49
+
+]
+LaTeX Info: Redefining \. on input line 71.
+LaTeX Info: Redefining \% on input line 71.
+ [50])
+(anexos/anexo-B.tex
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [51]
+<imagenes/Algoritmo1_2023.jpeg, id=996, 480.46167pt x 400.83083pt>
+File: imagenes/Algoritmo1_2023.jpeg Graphic file (type jpg)
+<use imagenes/Algoritmo1_2023.jpeg>
+Package pdftex.def Info: imagenes/Algoritmo1_2023.jpeg  used on input line 8.
+(pdftex.def)             Requested size: 240.23024pt x 200.41492pt.
+<imagenes/Algoritmo2_2023.jpeg, id=997, 480.46167pt x 400.83083pt>
+File: imagenes/Algoritmo2_2023.jpeg Graphic file (type jpg)
+<use imagenes/Algoritmo2_2023.jpeg>
+Package pdftex.def Info: imagenes/Algoritmo2_2023.jpeg  used on input line 15.
+(pdftex.def)             Requested size: 240.23024pt x 200.41492pt.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/Algoritmo3_2023.jpeg, id=998, 480.46167pt x 400.83083pt>
+File: imagenes/Algoritmo3_2023.jpeg Graphic file (type jpg)
+<use imagenes/Algoritmo3_2023.jpeg>
+Package pdftex.def Info: imagenes/Algoritmo3_2023.jpeg  used on input line 22.
+(pdftex.def)             Requested size: 240.23024pt x 200.41492pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/contribuciÃ³n_dim1PCA.jpg, id=999, 873.86475pt x 511.31026pt>
+File: imagenes/contribuciÃ³n_dim1PCA.jpg Graphic file (type jpg)
+<use imagenes/contribuciÃ³n_dim1PCA.jpg>
+Package pdftex.def Info: imagenes/contribuciÃ³n_dim1PCA.jpg  used on input line
+ 30.
+(pdftex.def)             Requested size: 436.9313pt x 255.6545pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/contribuciÃ³n_dim2PCA.jpg, id=1000, 877.47826pt x 511.9125pt>
+File: imagenes/contribuciÃ³n_dim2PCA.jpg Graphic file (type jpg)
+<use imagenes/contribuciÃ³n_dim2PCA.jpg>
+Package pdftex.def Info: imagenes/contribuciÃ³n_dim2PCA.jpg  used on input line
+ 37.
+(pdftex.def)             Requested size: 438.73805pt x 255.95563pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/graph_individuals.PCA.jpg, id=1001, 529.98pt x 298.11375pt>
+File: imagenes/graph_individuals.PCA.jpg Graphic file (type jpg)
+<use imagenes/graph_individuals.PCA.jpg>
+Package pdftex.def Info: imagenes/graph_individuals.PCA.jpg  used on input line
+ 44.
+(pdftex.def)             Requested size: 264.98933pt x 149.0565pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/graph_variables_PCA.jpg, id=1002, 586.5915pt x 510.708pt>
+File: imagenes/graph_variables_PCA.jpg Graphic file (type jpg)
+<use imagenes/graph_variables_PCA.jpg>
+Package pdftex.def Info: imagenes/graph_variables_PCA.jpg  used on input line 5
+1.
+(pdftex.def)             Requested size: 293.29503pt x 255.35336pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/imagenes_antiguas/Rplot.jpeg, id=1003, 387.69844pt x 406.51875pt>
+File: imagenes/imagenes_antiguas/Rplot.jpeg Graphic file (type jpg)
+<use imagenes/imagenes_antiguas/Rplot.jpeg>
+Package pdftex.def Info: imagenes/imagenes_antiguas/Rplot.jpeg  used on input l
+ine 58.
+(pdftex.def)             Requested size: 193.84874pt x 203.25887pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/metodo_del_codo2023.jpg, id=1004, 875.06924pt x 554.07pt>
+File: imagenes/metodo_del_codo2023.jpg Graphic file (type jpg)
+<use imagenes/metodo_del_codo2023.jpg>
+Package pdftex.def Info: imagenes/metodo_del_codo2023.jpg  used on input line 6
+7.
+(pdftex.def)             Requested size: 175.01074pt x 110.81203pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/imagenes_antiguas/Optimal_number_of_clusters.jpeg, id=1005, 387.69844
+pt x 406.51875pt>
+File: imagenes/imagenes_antiguas/Optimal_number_of_clusters.jpeg Graphic file (
+type jpg)
+<use imagenes/imagenes_antiguas/Optimal_number_of_clusters.jpeg>
+Package pdftex.def Info: imagenes/imagenes_antiguas/Optimal_number_of_clusters.
+jpeg  used on input line 74.
+(pdftex.def)             Requested size: 193.84874pt x 203.25887pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/tabla_multicriterio.jpg, id=1006, 592.89465pt x 352.89287pt>
+File: imagenes/tabla_multicriterio.jpg Graphic file (type jpg)
+<use imagenes/tabla_multicriterio.jpg>
+Package pdftex.def Info: imagenes/tabla_multicriterio.jpg  used on input line 8
+3.
+(pdftex.def)             Requested size: 296.4466pt x 176.446pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/esquema_trabajo.jpg, id=1007, 831.105pt x 459.6372pt>
+File: imagenes/esquema_trabajo.jpg Graphic file (type jpg)
+<use imagenes/esquema_trabajo.jpg>
+Package pdftex.def Info: imagenes/esquema_trabajo.jpg  used on input line 90.
+(pdftex.def)             Requested size: 415.55148pt x 229.81804pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/evolucion_medidas_calidad.jpeg, id=1008, 412.20667pt x 400.83083pt>
+File: imagenes/evolucion_medidas_calidad.jpeg Graphic file (type jpg)
+<use imagenes/evolucion_medidas_calidad.jpeg>
+Package pdftex.def Info: imagenes/evolucion_medidas_calidad.jpeg  used on input
+ line 97.
+(pdftex.def)             Requested size: 206.10283pt x 200.41492pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/cluster_envejecidos.jpeg, id=1009, 903.375pt x 877.94667pt>
+File: imagenes/cluster_envejecidos.jpeg Graphic file (type jpg)
+<use imagenes/cluster_envejecidos.jpeg>
+Package pdftex.def Info: imagenes/cluster_envejecidos.jpeg  used on input line 
+104.
+(pdftex.def)             Requested size: 451.6864pt x 438.97226pt.
+
+Overfull \hbox (10.66867pt too wide) in paragraph at lines 104--105
+ [][] 
+ []
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/Consistenciaclustersenvejecidos.jpeg, id=1010, 411.5375pt x 400.16167
+pt>
+File: imagenes/Consistenciaclustersenvejecidos.jpeg Graphic file (type jpg)
+<use imagenes/Consistenciaclustersenvejecidos.jpeg>
+Package pdftex.def Info: imagenes/Consistenciaclustersenvejecidos.jpeg  used on
+ input line 111.
+(pdftex.def)             Requested size: 205.76825pt x 200.08034pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/frecuencia_variables.jpg, id=1011, 532.389pt x 154.77824pt>
+File: imagenes/frecuencia_variables.jpg Graphic file (type jpg)
+<use imagenes/frecuencia_variables.jpg>
+Package pdftex.def Info: imagenes/frecuencia_variables.jpg  used on input line 
+118.
+(pdftex.def)             Requested size: 266.19385pt x 77.38893pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/resultados2023/patron3_2023.jpeg, id=1012, 903.375pt x 664.4825pt>
+File: imagenes/resultados2023/patron3_2023.jpeg Graphic file (type jpg)
+<use imagenes/resultados2023/patron3_2023.jpeg>
+Package pdftex.def Info: imagenes/resultados2023/patron3_2023.jpeg  used on inp
+ut line 125.
+(pdftex.def)             Requested size: 451.6864pt x 332.24043pt.
+
+Overfull \hbox (10.66867pt too wide) in paragraph at lines 125--126
+ [][] 
+ []
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+<imagenes/agrupaciones_colores.jpeg, id=1013, 1580.57167pt x 1537.07584pt>
+File: imagenes/agrupaciones_colores.jpeg Graphic file (type jpg)
+<use imagenes/agrupaciones_colores.jpeg>
+Package pdftex.def Info: imagenes/agrupaciones_colores.jpeg  used on input line
+ 132.
+(pdftex.def)             Requested size: 395.14195pt x 384.26802pt.
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+) (anexos/anexo-C.tex [52
+
+ <./imagenes/Algoritmo1_2023.jpeg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [53 <./imagenes/Algoritmo2_2023.jpeg> <./imagenes/Algoritmo3_2023.jpeg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [54 <./imagenes/contribuciÃ³n_dim1PCA.jpg> <./imagenes/contribuciÃ³n_dim2PCA.j
+pg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [55 <./imagenes/graph_individuals.PCA.jpg> <./imagenes/graph_variables_PCA.jpg
+>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [56 <./imagenes/imagenes_antiguas/Rplot.jpeg> <./imagenes/metodo_del_codo2023.
+jpg> <./imagenes/imagenes_antiguas/Optimal_number_of_clusters.jpeg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [57 <./imagenes/tabla_multicriterio.jpg> <./imagenes/esquema_trabajo.jpg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [58 <./imagenes/evolucion_medidas_calidad.jpeg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [59 <./imagenes/cluster_envejecidos.jpeg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [60 <./imagenes/Consistenciaclustersenvejecidos.jpeg> <./imagenes/frecuencia_v
+ariables.jpg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+
+[61 <./imagenes/resultados2023/patron3_2023.jpeg>]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+ [62 <./imagenes/agrupaciones_colores.jpeg>]
+Overfull \hbox (19.82333pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/bx/n/10 Clúster|  
+ []
+
+
+Overfull \hbox (5.96872pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/bx/n/10 Categoría|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 52--52
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (19.82333pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/bx/n/10 Clúster|  
+ []
+
+
+Overfull \hbox (5.96872pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/bx/n/10 Categoría|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 102--102
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (19.82333pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/bx/n/10 Clúster|  
+ []
+
+
+Overfull \hbox (5.96872pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/bx/n/10 Categoría|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 152--152
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (19.82333pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/bx/n/10 Clúster|  
+ []
+
+
+Overfull \hbox (5.96872pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/bx/n/10 Categoría|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 202--202
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (19.82333pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/bx/n/10 Clúster|  
+ []
+
+
+Overfull \hbox (5.96872pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/bx/n/10 Categoría|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+
+Overfull \hbox (2.89308pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Mayor_en|  
+ []
+
+
+Overfull \hbox (26.22072pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Mayor_en|  
+ []
+
+
+Overfull \hbox (3.17079pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 Menor_en|  
+ []
+
+
+Overfull \hbox (26.49843pt too wide) in paragraph at lines 252--252
+[]|\T1/cmr/m/n/10 2da_Menor_en|  
+ []
+
+)
+
+Package natbib Warning: There were undefined citations.
+
+[63
+
+]
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
+ [64]
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
+ [65]
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
+ [66]
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
+ [67]
+LaTeX Info: Redefining \. on input line 46.
+LaTeX Info: Redefining \% on input line 46.
+ [68] (main.aux
+LaTeX Info: Redefining \. on input line 11.
+LaTeX Info: Redefining \% on input line 11.
+)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+Package rerunfilecheck Info: File `main.out' has not changed.
+(rerunfilecheck)             Checksum: EF37D4A00BF1E10654162278AF2D6FA8;16709.
+ ) 
+Here is how much of TeX's memory you used:
+ 20522 strings out of 474485
+ 325492 string characters out of 5753550
+ 2036542 words of memory out of 5000000
+ 42053 multiletter control sequences out of 15000+600000
+ 589719 words of font info for 124 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 84i,13n,96p,2005b,2128s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+pdfTeX warning (dest): name{lstnumber.Alph0.3.18} has been referenced but does 
+not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{lstnumber.Alph0.2.17} has been referenced but does 
+not exist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{lstnumber.Alph0.1.3} has been referenced but does n
+ot exist, replaced by a fixed one
+
+ <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm10
+00.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\
+ecbx1000.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/d
+pi600\ectt1095.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappe
+n/ec/dpi600\ecbx0800.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/j
+knappen/ec/dpi600\ecbi1200.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/lj
+four/jknappen/ec/dpi600\ecrm0600.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts
+/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\milae\AppData\Local\MiKTeX
+\fonts/pk/ljfour/public/bbold/dpi600\bbold12.pk> <C:\Users\milae\AppData\Local\
+MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\milae\AppData\
+Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\milae\Ap
+pData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\mi
+lae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Us
+ers\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecxc1200.pk> 
+<C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc120
+0.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\e
+cbx1200.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
+i600\ecrm1200.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen
+/ec/dpi600\ecbx2488.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljfour/jk
+nappen/ec/dpi600\ecrm1440.pk> <C:\Users\milae\AppData\Local\MiKTeX\fonts/pk/ljf
+our/jknappen/ec/dpi600\ecrm2074.pk><C:/Program Files/MiKTeX/fonts/type1/public/
+amsfonts/cm/cmbx12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmbx8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C
+:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Program Fi
+les/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Program Files/MiKTeX/fo
+nts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Program Files/MiKTeX/fonts/type1/pub
+lic/amsfonts/cm/cmmib10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfont
+s/cmextra/cmmib8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cm
+r12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Pr
+ogram Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Program Files/Mi
+KTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/MiKTeX/fonts/t
+ype1/public/amsfonts/cm/cmsy6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/a
+msfonts/cm/cmsy8.pfb>
+Output written on main.pdf (78 pages, 3530471 bytes).
+PDF statistics:
+ 1924 PDF objects out of 2073 (max. 8388607)
+ 356 named destinations out of 1000 (max. 500000)
+ 683 words of extra memory for PDF output out of 10000 (max. 10000000)
+

@@ -1,0 +1,81 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Case mismatch error between cite keys Jolliffe2016.pdf and jolliffe2016.pdf
+---line 53 of file main.aux
+ : \citation{Jolliffe2016.pdf
+ :                           }
+I'm skipping whatever remains of this command
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: plainnat.bst
+Reallocating 'name_of_file' (item size: 1) to 25 items.
+Database file #1: bibliografia/referencias.bib
+Name 1 in "Cross, G. R., and A. K. Jain." has a comma at the end for entry Cross
+while executing---line 1347 of file plainnat.bst
+Name 1 in "Cross, G. R., and A. K. Jain." has a comma at the end for entry Cross
+while executing---line 1347 of file plainnat.bst
+Name 1 in "JGuy Brock, Vasyl Pihur, Susmita Datta, and Somnath Datta" has a comma at the end for entry clValid.pdf
+while executing---line 1347 of file plainnat.bst
+Name 1 in "JGuy Brock, Vasyl Pihur, Susmita Datta, and Somnath Datta" has a comma at the end for entry clValid.pdf
+while executing---line 1347 of file plainnat.bst
+Warning--empty journal in carmona2024algoritmos
+Name 1 in "Cross, G. R., and A. K. Jain." has a comma at the end for entry Cross
+while executing---line 1429 of file plainnat.bst
+Name 1 in "Cross, G. R., and A. K. Jain." has a comma at the end for entry Cross
+while executing---line 1429 of file plainnat.bst
+Warning--empty journal in Cross
+Warning--empty year in Cross
+Warning--empty year in Cross
+Warning--empty journal in gomezmejora_kmeans
+Warning--empty year in gomezmejora_kmeans
+Warning--empty year in gomezmejora_kmeans
+Warning--empty journal in hopkins
+Name 1 in "JGuy Brock, Vasyl Pihur, Susmita Datta, and Somnath Datta" has a comma at the end for entry clValid.pdf
+while executing---line 1429 of file plainnat.bst
+Name 1 in "JGuy Brock, Vasyl Pihur, Susmita Datta, and Somnath Datta" has a comma at the end for entry clValid.pdf
+while executing---line 1429 of file plainnat.bst
+Warning--empty journal in clValid.pdf
+Warning--empty journal in neira2021alternativas
+Warning--empty journal in torres2023uso
+You've used 23 entries,
+            2773 wiz_defined-function locations,
+            736 strings with 9310 characters,
+and the built_in function-call counts, 10553 in all, are:
+= -- 949
+> -- 565
+< -- 21
++ -- 194
+- -- 171
+* -- 806
+:= -- 1604
+add.period$ -- 72
+call.type$ -- 23
+change.case$ -- 125
+chr.to.int$ -- 23
+cite$ -- 57
+duplicate$ -- 504
+empty$ -- 878
+format.name$ -- 209
+if$ -- 2229
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 22
+newline$ -- 124
+num.names$ -- 92
+pop$ -- 265
+preamble$ -- 1
+purify$ -- 102
+quote$ -- 0
+skip$ -- 393
+stack$ -- 0
+substring$ -- 398
+swap$ -- 59
+text.length$ -- 5
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 253
+warning$ -- 11
+while$ -- 99
+width$ -- 0
+write$ -- 297
+(There were 9 error messages)

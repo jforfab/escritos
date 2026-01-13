@@ -1,0 +1,31 @@
+\chapter{Conclusiones}
+
+La presente investigación tuvo como objetivo central desarrollar y aplicar un marco metodológico robusto para la caracterización espaciotemporal de poblaciones multivariadas, superando limitaciones clave en la selección, validación y comparabilidad temporal de los enfoques de \textit{clustering}. Aplicado al caso de estudio de la fuerza laboral en los 168 municipios de Cuba (2016-2024), el marco demostró su efectividad tanto en el plano metodológico como en el sustantivo. A continuación, se sintetizan las conclusiones principales derivadas del trabajo.
+
+\section{Conclusiones metodológicas}
+
+1. \textbf{La selección del algoritmo de \textit{clustering} debe basarse en un consenso multicriterio}. La evaluación comparativa de tres algoritmos (K-means simple, PCA+K-means, SOM+K-means) mediante un portafolio de seis métricas de validación (Silueta, APN, AD, ADM, FOM, SSE) permitió una selección objetiva y fundamentada. Para los datos municipales cubanos, el algoritmo \textbf{SOM+K-means} se identificó como el más robusto, destacando la ventaja de los Mapas Auto-Organizados para preservar la topología de datos con estructura espacial.
+
+2. \textbf{La homologación temporal es un componente crítico para el análisis longitudinal}. La estrategia propuesta, que supera la arbitrariedad de las etiquetas de cluster mediante la caracterización de perfiles conceptuales (basados en variables distintivas) y el uso del índice de Jaccard, permite rastrear de manera consistente la evolución de estructuras poblacionales a lo largo del tiempo. Esta estrategia resuelve un problema metodológico persistente y es generalizable a otros estudios diacrónicos.
+
+3. \textbf{Un marco integrado y reproducible incrementa la transparencia y validez del análisis}. La implementación del flujo completo de trabajo en R, desde el preprocesamiento de microdatos hasta la caracterización final, garantiza la replicabilidad del estudio y establece una plantilla válida para el análisis espaciotemporal de poblaciones complejas en distintos contextos.
+
+\section{Conclusiones sustantivas sobre la fuerza laboral cubana}
+
+1. \textbf{Existe una heterogeneidad estructural profunda en el mercado laboral cubano a nivel municipal}. El análisis identificó \textbf{siete perfiles ocupacionales-demográficos} claramente diferenciados, demostrando que los promedios nacionales o provinciales ocultan realidades territoriales disímiles en términos de composición ocupacional, estructura etaria y condiciones socioeconómicas.
+
+2. \textbf{Se consolida un perfil estable de " envejecimiento avanzado y terciarización urbana"}. A lo largo del período 2016-2024, un conjunto de municipios —caracterizados por una mayor edad media, alta proporción de jubilados, predominio de ocupaciones técnicas y de servicios, e ingresos significativamente superiores en moneda libremente convertible— se mantuvo como un cluster coherente y persistente. Este perfil constituye la manifestación espacial más clara del acelerado proceso de envejecimiento poblacional y de la terciarización económica en Cuba.
+
+3. \textbf{La dinámica temporal muestra mayor persistencia que cambio}. La alta estabilidad en la pertenencia de los municipios a los perfiles principales sugiere que los determinantes de la diferenciación laboral territorial son de carácter estructural y de largo plazo. Los cambios observados fueron menos frecuentes y de menor magnitud que la continuidad, indicando una relativa rigidez en la configuración del mercado laboral municipal en el corto y mediano plazo.
+
+\section{Aportes principales de la investigación}
+
+En conjunto, esta tesis realiza una doble contribución:
+
+- \textbf{Aporte metodológico}: Propone, desarrolla y valida un \textbf{marco metodológico integral} para el análisis espaciotemporal mediante \textit{clustering}, que integra de forma novedosa: (i) un protocolo de comparación y selección algorítmica basado en consenso multicriterio, (ii) una estrategia explícita de homologación temporal para el rastreo de perfiles conceptuales, y (iii) una implementación reproducible en R. Este marco llena una brecha identificada en la literatura y es transferible a otras áreas de estudio.
+
+- \textbf{Aporte aplicado al contexto cubano}: Genera la \textbf{primera caracterización longitudinal de perfiles laborales a nivel de los 168 municipios cubanos}, proporcionando evidencia cuantitativa robusta sobre los patrones de diferenciación y persistencia en la estructura de la fuerza laboral. Los resultados ofrecen una base diagnóstica sólida para el diseño de estudios sociales.
+
+\section{Reflexión final}
+
+La caracterización de poblaciones complejas en contextos espaciales y temporales requiere de enfoques metodológicos que sean tan sofisticados y multidimensionales como los fenómenos que buscan describir. Esta investigación ha demostrado que, al abordar de frente los desafíos de selección algorítmica, validación y comparabilidad temporal, es posible extraer conocimientos profundos y útiles a partir de datos multivariados. El marco propuesto se erige como una herramienta estadística válida y replicable para el diagnóstico y monitoreo de poblaciones en cualquier contexto donde la heterogeneidad y el cambio en el tiempo sean preocupaciones centrales.

@@ -1,0 +1,46 @@
+% main.tex
+%\documentclass[12pt, twoside, openright]{book}
+\documentclass[12pt, twoside, openany]{book}  
+% ========== CONFIGURACIONES ==========
+\input{config/paquetes}
+\input{config/comandos}
+\input{config/configuracion}
+\input{config/estilos}
+
+% ========== INICIO DEL DOCUMENTO ==========
+\begin{document}
+
+% ========== PÁGINAS PRELIMINARES ==========
+\frontmatter
+\input{portada}            % Página de título
+\input{abstract}           % Resumen
+\input{dedicatoria}        % Dedicatoria (opcional)
+\input{agradecimientos}    % Agradecimientos (opcional)
+
+% Índices
+\tableofcontents           % Índice general
+\listoffigures             % Índice de figuras (opcional)
+\listoftables              % Índice de tablas (opcional)
+
+% ========== CUERPO PRINCIPAL ==========
+\mainmatter
+\input{capitulos/introduccion}
+\input{capitulos/marco-teorico}
+\input{capitulos/metodologia}
+\input{capitulos/resultados}
+\input{capitulos/discusion}
+\input{capitulos/conclusiones}
+
+% ========== BIBLIOGRAFÍA ==========
+\backmatter
+%\bibliographystyle{apalike}  % O el estilo que requiera tu universidad
+\bibliographystyle{plainnat}
+\bibliography{bibliografia/referencias}
+
+% ========== ANEXOS ==========
+\appendix
+\input{anexos/anexo-A}
+\input{anexos/anexo-B}
+\input{anexos/anexo-C}
+
+\end{document}

@@ -1,0 +1,61 @@
+\chapter{Discusión}
+
+El presente capítulo interpreta los resultados obtenidos a la luz de los objetivos planteados, el marco teórico-metodológico y la literatura especializada. La discusión se organiza en tres ejes principales: (i) el desempeño y aportes del marco metodológico desarrollado, (ii) la interpretación sustantiva de los perfiles laborales identificados y su dinámica temporal, y (iii) las limitaciones del estudio junto con sus implicaciones para futuras investigaciones.
+
+\section{Desempeño y robustez del marco metodológico propuesto}
+
+\subsection{Selección algorítmica mediante consenso multicriterio}
+Los resultados de la validación multicriterio confirmaron que la elección del algoritmo de \textit{clustering} no es trivial y depende críticamente de la estructura de los datos. El algoritmo \textbf{SOM + K-means} emergió consistentemente como el más robusto para la segmentación de municipios cubanos. Esta superioridad puede atribuirse a dos propiedades clave de los Mapas Auto-Organizados que son particularmente relevantes para datos con componente espacial:
+\begin{enumerate}
+	\item \textbf{Preservación topológica}: El SOM captura y mantiene las relaciones de vecindad entre observaciones en el espacio original. Dado que los municipios son unidades geográficas con continuidad territorial, esta propiedad permite que municipios similares y geográficamente cercanos se proyecten en neuronas adyacentes o en el mismo supercluster, reflejando mejor la estructura espacial subyacente.
+	\item \textbf{Reducción de ruido y robustez}: La etapa de cuantización vectorial del SOM actúa como un filtro que suaviza la influencia de observaciones atípicas o variabilidad aleatoria en los datos de encuesta, generando vectores de peso (neurona) más estables para la etapa final de K-means.
+\end{enumerate}
+
+La inferioridad relativa del enfoque \textbf{PCA + K-means} sugiere que, para este conjunto de datos, una reducción de dimensionalidad puramente lineal puede descartar variabilidad relevante para la diferenciación de perfiles socio-laborales. Aunque el PCA fue invaluable como herramienta exploratoria (como se evidenció en la identificación de grupos de variables en el biplot), su uso previo al clustering no maximizó la calidad de la partición final según el protocolo de consenso. Este hallazgo subraya la importancia de evaluar empíricamente las estrategias de preprocesamiento y no asumir su beneficio de manera automática.
+
+\subsection{Aporte de la estrategia de homologación temporal}
+El problema de la incomparabilidad de etiquetas entre ejecuciones independientes de un algoritmo de \textit{clustering} es un obstáculo metodológico bien documentado pero a menudo ignorado en análisis longitudinales. La estrategia de homologación propuesta, basada en el perfil conceptual de cada cluster (definido por sus variables distintivas) y el cálculo del índice de Jaccard, demostró ser una solución práctica y efectiva.
+
+Esta estrategia permitió trascender la mera comparación de etiquetas numéricas (e.g., Cluster 1 de 2016 vs. Cluster 3 de 2023) para realizar un \textbf{rastreo conceptual} de perfiles poblacionales (e.g., "perfil de envejecimiento avanzado y terciarización"). Así, se pudo distinguir entre un cambio genuino en la composición socioeconómica de un municipio y una simple re-etiquetación algorítmica. Este procedimiento constituye una de las contribuciones metodológicas más significativas del trabajo, ofreciendo un camino reproducible para estudios diacrónicos con técnicas no supervisadas.
+
+\section{Interpretación de los perfiles laborales municipales y su dinámica}
+
+\subsection{Perfiles estructurales y heterogeneidad territorial}
+La identificación de \textbf{siete perfiles ocupacionales-demográficos} estructuralmente diferenciados confirma la profunda heterogeneidad existente en el mercado laboral cubano, una realidad que los análisis agregados a nivel nacional o provincial tienden a enmascarar. La conexión entre los grupos de variables identificados en el biplot del PCA y los perfiles finales valida la coherencia interna del análisis.
+
+El perfil más estable y distintivo, caracterizado por \textbf{alta edad media, elevada proporción de jubilados, predominio de ocupaciones técnicas, profesionales y de servicios, e ingresos significativamente superiores en moneda libremente convertible}, puede interpretarse como la huella espacial del proceso de \textbf{envejecimiento poblacional acelerado} y de \textbf{terciarización económica} concentrada en polos urbanos específicos. Este hallazgo es consistente con la literatura sobre el cambio demográfico en Cuba y sugiere la consolidación de un modelo de desarrollo laboral desigual entre territorios.
+
+La persistencia de un perfil claramente \textbf{agrícola} (alto en el grupo 6 del CNUO) refleja la continuidad de una especialización productiva tradicional en ciertos municipios, mostrando menor permeabilidad a las transformaciones ocupacionales observadas en otros perfiles.
+
+\subsection{Dinámica temporal: persistencia estructural y cambio limitado}
+El análisis longitudinal reveló una notable \textbf{persistencia} en la estructura básica de los perfiles entre 2016 y 2024. Los altos valores del índice de Jaccard para los perfiles clave (especialmente el de  envejecimiento/terciarización) indican que, más allá de fluctuaciones menores, la composición nuclear de municipios en estos clusters se mantuvo estable.
+
+Esta estabilidad sugiere que los determinantes de la diferenciación laboral municipal en Cuba son de carácter \textbf{estructural y de largo plazo}, vinculados a factores como la dotación histórica de capital humano, la infraestructura económica, los flujos migratorios y las políticas de desarrollo territorial, más que a coyunturas económicas específicas del período. La identificación de esta persistencia es un aporte sustantivo clave, pues proporciona una línea base cuantitativa para evaluar el impacto futuro de políticas destinadas a modificar estas trayectorias territoriales.
+
+\section{Limitaciones, implicaciones y proyecciones}
+
+\subsection{Limitaciones del estudio}
+\begin{itemize}
+	\item \textbf{Naturaleza de los datos}: Los indicadores municipales se construyen a partir de una encuesta por muestreo (ENO). Si bien los procedimientos del ONEI garantizan representatividad, las estimaciones para municipios con menor tamaño muestral pueden tener mayor error estándar, introduciendo ruido en el análisis.
+	\item \textbf{Variables omitidas}: El perfil multivariado se limita a las variables disponibles en la ENO. Factores contextuales municipales como el PIB local, la inversión, o el acceso a infraestructura crítica, que podrían enriquecer la caracterización, no fueron incluidos.
+	\item \textbf{Decisión del parámetro K}: La elección de \( K = 7 \) clusters se basó en análisis exploratorios y en el criterio de estabilidad, pero sigue siendo una decisión del investigador. El marco propuesto mitiga este riesgo al permitir la agrupación posterior de clusters por perfiles conceptuales.
+	\item \textbf{Interpretación conceptual}: La denominación y caracterización narrativa de los perfiles, aunque rigurosamente basada en los datos, implica un componente de interpretación subjetiva por parte del investigador.
+\end{itemize}
+
+\subsection{Implicaciones para la política pública y la investigación}
+Los resultados trascienden el ámbito académico y ofrecen insumos valiosos para el diseño de políticas:
+\begin{itemize}
+	\item \textbf{Diagnóstico granular}: La tipología de siete perfiles proporciona un mapa detallado de la heterogeneidad laboral y demográfica municipal, esencial para pasar de políticas uniformes a estrategias \textbf{diferenciadas y territorialmente contextualizadas}.
+	\item \textbf{Focalización de intervenciones}: Municipios identificados dentro del perfil de "envejecimiento avanzado" podrían requerir políticas específicas de atención a la tercera edad, aprovechamiento del talento experto y atracción de población joven. Los perfiles agrícolas, por su parte, demandarían estrategias centradas en la tecnificación y el relevo generacional.
+	\item \textbf{Monitoreo de impacto}: La línea base establecida (2016-2024) y la metodología de homologación permiten monitorear de manera consistente cómo los cambios en políticas nacionales o shocks económicos se traducen en cambios en la pertenencia a perfiles municipales.
+\end{itemize}
+
+\subsection{Líneas futuras de investigación}
+Este trabajo abre varias rutas para investigación futura:
+\begin{enumerate}
+	\item \textbf{Generalización del marco}: Aplicar el marco metodológico integrado (comparación multicriterio + homologación temporal) a otros dominios de política pública (salud, educación, pobreza) para probar su generalidad y utilidad.
+	\item \textbf{Análisis de transiciones}: Profundizar en el análisis de las observaciones que cambiaron de perfil, investigando las características y eventos que pudieron desencadenar dicha transición.
+	\item \textbf{Desarrollo de software}: Empaquetar la metodología en una herramienta de software (e.g., un paquete de R) que automatice el flujo de trabajo, facilitando su adopción por otros investigadores y planificadores.
+\end{enumerate}
+
+En síntesis, esta investigación demostró que un enfoque metodológico riguroso y transparente, que combine comparación algorítmica, validación multicriterio y una estrategia explícita para el análisis longitudinal, no solo produce resultados más robustos, sino que también revela patrones sustantivos profundos sobre la estructura y dinámica de poblaciones complejas, como lo es la fuerza laboral municipal cubana.
